@@ -1,0 +1,24 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Logs & temp
+*.log
+*.tmp
+tmp/
+.cache/
+
+# Staging area lives OUTSIDE this repo (../.staging); guard anyway
+.staging/

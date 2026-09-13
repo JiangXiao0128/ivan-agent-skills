@@ -1,0 +1,64 @@
+{
+  "library": "ivan-agent-skills",
+  "generated": "2026-09-13",
+  "skills": {
+    "find-skills": {
+      "source_files": 1,
+      "copied_source_files": 1,
+      "repo_files": 2,
+      "deploy_files": 2,
+      "repo_content_matches_source": "identical",
+      "deploy_content_matches_source": "identical",
+      "repo_vs_deploy": "identical",
+      "added_to_copy": [
+        "LICENSE"
+      ],
+      "excluded_from_copy": [],
+      "consistent": true
+    },
+    "grill-me": {
+      "source_files": 2,
+      "copied_source_files": 2,
+      "repo_files": 3,
+      "deploy_files": 3,
+      "repo_content_matches_source": "identical",
+      "deploy_content_matches_source": "identical",
+      "repo_vs_deploy": "identical",
+      "added_to_copy": [
+        "LICENSE"
+      ],
+      "excluded_from_copy": [],
+      "consistent": true
+    },
+    "planning-with-files": {
+      "source_files": 32,
+      "copied_source_files": 32,
+      "repo_files": 33,
+      "deploy_files": 33,
+      "repo_content_matches_source": "identical",
+      "deploy_content_matches_source": "identical",
+      "repo_vs_deploy": "identical",
+      "added_to_copy": [
+        "LICENSE"
+      ],
+      "excluded_from_copy": [],
+      "consistent": true
+    },
+    "agent-handoff": {
+      "source_files": 19,
+      "copied_source_files": 16,
+      "repo_files": 16,
+      "deploy_files": 16,
+      "repo_content_matches_source": "identical",
+      "deploy_content_matches_source": "identical",
+      "repo_vs_deploy": "identical",
+      "added_to_copy": [],
+      "excluded_from_copy": [
+        "assets/readme/hero.png",
+        "assets/readme/scenarios.png",
+        "assets/readme/workflow.png"
+      ],
+      "consistent": true
+    }
+  }
+}

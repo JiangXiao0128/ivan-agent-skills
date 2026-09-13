@@ -1,0 +1,98 @@
+{
+  "library": "ivan-agent-skills",
+  "version": "v0-phase2",
+  "pinned_at": "2026-09-13",
+  "notes": "Each skill is pinned to an exact upstream commit. Copies in skills/ are byte-identical to the pinned upstream subtree, with the upstream LICENSE added when the skill subdirectory did not contain one. agent-handoff excludes upstream assets/readme/*.png (documentation images only).",
+  "skills": [
+    {
+      "name": "find-skills",
+      "source": {
+        "owner": "vercel-labs",
+        "repo": "skills",
+        "url": "https://github.com/vercel-labs/skills",
+        "subtree": "skills/find-skills",
+        "commit": "d667282815248da03a08a18272b5d2eef9caf77c",
+        "ref_at_pin": "HEAD (main)"
+      },
+      "license": {
+        "spdx": "MIT",
+        "file_in_copy": "skills/find-skills/LICENSE",
+        "copyright": "Copyright (c) 2026 Vercel, Inc."
+      },
+      "pinned_at": "2026-09-13",
+      "status": "pinned",
+      "notes": "Single-file skill (SKILL.md). LICENSE copied from repo root."
+    },
+    {
+      "name": "grill-me",
+      "source": {
+        "owner": "mattpocock",
+        "repo": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "subtree": "skills/productivity/grill-me",
+        "commit": "3cca18b368ae95cdbdebbff572ccafa662551015",
+        "ref_at_pin": "HEAD (main)"
+      },
+      "license": {
+        "spdx": "MIT",
+        "file_in_copy": "skills/grill-me/LICENSE",
+        "copyright": "Copyright (c) 2026 Matt Pocock"
+      },
+      "pinned_at": "2026-09-13",
+      "status": "pinned",
+      "derived_assets": [
+        {
+          "path": "references/grilling.md",
+          "derived_from": "mattpocock/skills@3cca18b368ae95cdbdebbff572ccafa662551015 skills/productivity/grilling/SKILL.md",
+          "kind": "IASL derived version (original text preserved + derivation header)",
+          "reason": "grill-me delegates to the grilling workflow; snapshotted so the library is self-contained"
+        }
+      ],
+      "notes": "grill-me has disable-model-invocation: true and delegates to grilling."
+    },
+    {
+      "name": "planning-with-files",
+      "source": {
+        "owner": "OthmanAdi",
+        "repo": "planning-with-files",
+        "url": "https://github.com/OthmanAdi/planning-with-files",
+        "subtree": "skills/planning-with-files",
+        "commit": "1ec8f4eb5c683e31644856d98f9abde0d5a53448",
+        "ref_at_pin": "HEAD (main)"
+      },
+      "license": {
+        "spdx": "MIT",
+        "file_in_copy": "skills/planning-with-files/LICENSE",
+        "copyright": "Copyright (c) 2026 Ahmad Adi"
+      },
+      "pinned_at": "2026-09-13",
+      "status": "pinned",
+      "notes": "Includes sh/ps1/py helper scripts and markdown plan templates."
+    },
+    {
+      "name": "agent-handoff",
+      "source": {
+        "owner": "WeirdSky924",
+        "repo": "agent-handoff-skill",
+        "url": "https://github.com/WeirdSky924/agent-handoff-skill",
+        "subtree": "/ (repository root)",
+        "commit": "ef01fa9db0ea0aab19141954644a1049da4da795",
+        "ref_at_pin": "HEAD (main)"
+      },
+      "license": {
+        "spdx": "MIT",
+        "file_in_copy": "skills/agent-handoff/LICENSE",
+        "copyright": "Copyright (c) 2026 WeirdSky924"
+      },
+      "pinned_at": "2026-09-13",
+      "status": "pinned",
+      "excluded_from_copy": [
+        "assets/readme/hero.png",
+        "assets/readme/scenarios.png",
+        "assets/readme/workflow.png"
+      ],
+      "exclusion_reason": "README illustrations only; not functional skill assets. All functional files (SKILL.md, scripts/, references/, templates/, agents/, package.json, LICENSE) retained byte-identical.",
+      "notes": "Note: upstream repo is agent-handoff-skill; the task's 'agent-handoff' refers to this project (its SKILL.md name is agent-handoff)."
+    }
+  ]
+}
