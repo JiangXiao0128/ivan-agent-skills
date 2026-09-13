@@ -1,0 +1,14 @@
+{
+  "slug": "zhiming-comprehensive",
+  "name": "八字综合分析",
+  "version": "1.0.5",
+  "installedAt": 1789269350558,
+  "source": "skillhub",
+  "iconSource": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png",
+  "labels": {
+    "pricing_type": "paid",
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "C:\\Users\\江晓\\.workbuddy\\skills\\zhiming-comprehensive__skillhub\\_icon.png",
+  "iconDownloadedFrom": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/0c9b068f-f22e-44e2-96fe-d2b6f5b43b07.png"
+}

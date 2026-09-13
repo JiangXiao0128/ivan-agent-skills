@@ -1,0 +1,602 @@
+{
+  "collection": "workbuddy-local-transferred-skills",
+  "installed_root": "C:\\Users\\江晓\\.workbuddy\\skills",
+  "recorded_at": "2026-09-13",
+  "policy": "Byte-identical copy of the user's WorkBuddy user-level skill installs; files >1MB excluded and listed; licenses retained when the skill ships one. Personal-use library.",
+  "skills": [
+    {
+      "name": "agent-browser",
+      "installed_dir": "agent-browser__skillhub",
+      "version": "1.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 4,
+      "size_kb": 5.2,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "agent-browser",
+        "skill_id": null,
+        "market_name": "Agent Browser",
+        "installed_at": "2026-09-13",
+        "owner_id": "622189",
+        "published_at_ver": "1.0.0"
+      }
+    },
+    {
+      "name": "anti-distill",
+      "installed_dir": "anti-distill",
+      "version": "1.0.1",
+      "author": null,
+      "homepage": "https://github.com/leilei926524-tech/anti-distill",
+      "license_status": "undeclared",
+      "files": 6,
+      "size_kb": 20.0,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2053081330835554304",
+        "market_name": "反蒸馏",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "code-review-and-quality",
+      "installed_dir": "code-review-and-quality",
+      "version": "1.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "MIT",
+      "files": 2,
+      "size_kb": 20.5,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2095470423694323712",
+        "market_name": "代码审查与质量",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "darwin-skill",
+      "installed_dir": "darwin-skill",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 20,
+      "size_kb": 201.3,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2053081519859650560",
+        "market_name": "darwin-skill",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "design-master",
+      "installed_dir": "design-master__skillhub",
+      "version": "2.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 42,
+      "size_kb": 550.7,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "design-master",
+        "skill_id": null,
+        "market_name": "设计大师",
+        "installed_at": "2026-09-12",
+        "owner_id": "445572",
+        "published_at_ver": "2.1.2"
+      }
+    },
+    {
+      "name": "dev-expert",
+      "installed_dir": "dev-expert__skillhub",
+      "version": "1.21.5",
+      "author": "智慧&半岛-www.52yuer.cn",
+      "homepage": null,
+      "license_status": "MIT",
+      "files": 81,
+      "size_kb": 945.0,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "dev-expert",
+        "skill_id": null,
+        "market_name": "编程专家.Skill",
+        "installed_at": "2026-09-13",
+        "owner_id": "448977",
+        "published_at_ver": "1.21.6"
+      }
+    },
+    {
+      "name": "frontend-design",
+      "installed_dir": "superdesign__skillhub",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 4,
+      "size_kb": 8.5,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "superdesign",
+        "skill_id": null,
+        "market_name": "SuperDesign",
+        "installed_at": "2026-09-13",
+        "owner_id": "kn79bhw9e6awqnf5v5y0ybsncd7ynfvp",
+        "published_at_ver": "1.0.0"
+      }
+    },
+    {
+      "name": "fullstack-dev",
+      "installed_dir": "fullstack-dev",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "MIT",
+      "files": 11,
+      "size_kb": 121.4,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2053082011994116096",
+        "market_name": "全栈开发",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "grilling",
+      "installed_dir": "grilling",
+      "version": "1.0.0",
+      "author": "个人开发者",
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 2,
+      "size_kb": 1.6,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2095263945412698112",
+        "market_name": "严格拷问",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "humanizer",
+      "installed_dir": "humanizer__skillhub",
+      "version": "2.1.1",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 5,
+      "size_kb": 21.7,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "humanizer",
+        "skill_id": null,
+        "market_name": "Humanizer",
+        "installed_at": "2026-09-13",
+        "owner_id": "kn7fsrcz4428cmw3xb91h4t4dh7ztjxx",
+        "published_at_ver": "1.0.0"
+      }
+    },
+    {
+      "name": "impeccable",
+      "installed_dir": "impeccable",
+      "version": "2.0.0",
+      "author": null,
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "license_status": "declared:Apache 2.0. Based on Anthropic's frontend-design skill. See NOTICE.md for attribution.",
+      "files": 32,
+      "size_kb": 206.6,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2053082862415904768",
+        "market_name": "Impeccable（前端设计工具集）",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "meihua-yishu",
+      "installed_dir": "meihua-yishu__skillhub",
+      "version": "2.0.0",
+      "author": "熵海领航",
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 15,
+      "size_kb": 100.0,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "meihua-yishu",
+        "skill_id": null,
+        "market_name": "梅花易数专业解卦",
+        "installed_at": "2026-09-13",
+        "owner_id": "603742",
+        "published_at_ver": "1.0.2"
+      }
+    },
+    {
+      "name": "ontology",
+      "installed_dir": "ontology__skillhub",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 7,
+      "size_kb": 42.4,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "ontology",
+        "skill_id": null,
+        "market_name": "ontology",
+        "installed_at": "2026-09-13",
+        "owner_id": "kn72dv4fm7ss7swbq47nnpad9x7zy2jh",
+        "published_at_ver": "1.0.4"
+      }
+    },
+    {
+      "name": "pink-crystal-workbuddy-skin",
+      "installed_dir": "pink-crystal-workbuddy-skin",
+      "version": "3.1.2",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 19,
+      "size_kb": 18991.6,
+      "consistent": true,
+      "excluded_over_1mb": [
+        "assets/dynamic/bg.b64.txt",
+        "assets/dynamic/skin.css"
+      ],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2079402133322457088",
+        "market_name": "WorkBuddy 换肤",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "proactive-agent",
+      "installed_dir": "proactive-agent__skillhub",
+      "version": "3.1.0",
+      "author": "halthelobster",
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 17,
+      "size_kb": 85.3,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "proactive-agent",
+        "skill_id": null,
+        "market_name": "Proactive Agent",
+        "installed_at": "2026-09-13",
+        "owner_id": "kn7agvhxan0vcwfmhrjhwg4n9s802d7k",
+        "published_at_ver": "3.1.0"
+      }
+    },
+    {
+      "name": "qt-visual-verification",
+      "installed_dir": "qt-visual-verification",
+      "version": "1.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 1,
+      "size_kb": 6.3,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": null
+    },
+    {
+      "name": "self-improvement",
+      "installed_dir": "self-improving-agent__skillhub",
+      "version": "3.0.24",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 19,
+      "size_kb": 64.1,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "self-improving-agent",
+        "skill_id": null,
+        "market_name": "self-improving agent",
+        "installed_at": "2026-09-13",
+        "owner_id": "622189",
+        "published_at_ver": "3.0.24"
+      }
+    },
+    {
+      "name": "self-improving-proactive-agent",
+      "installed_dir": "self-improving__skillhub",
+      "version": "1.2.16",
+      "author": null,
+      "homepage": "https://clawic.com/skills/self-improving",
+      "license_status": "undeclared",
+      "files": 17,
+      "size_kb": 35.5,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "self-improving",
+        "skill_id": null,
+        "market_name": "Self-Improving + Proactive Agent",
+        "installed_at": "2026-09-13",
+        "owner_id": "622189",
+        "published_at_ver": "1.2.16"
+      }
+    },
+    {
+      "name": "singlefile-html-audit-fix",
+      "installed_dir": "singlefile-html-audit-fix",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 1,
+      "size_kb": 6.8,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": null
+    },
+    {
+      "name": "skill-vetter",
+      "installed_dir": "skill-vetter",
+      "version": "1.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 2,
+      "size_kb": 5.2,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2053082706530402304",
+        "market_name": "skill-vetter",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "summarize",
+      "installed_dir": "summarize__skillhub",
+      "version": "1.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 6,
+      "size_kb": 13.0,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "summarize",
+        "skill_id": null,
+        "market_name": "Summarize",
+        "installed_at": "2026-09-13",
+        "owner_id": "622189",
+        "published_at_ver": "1.0.0"
+      }
+    },
+    {
+      "name": "token-efficient-dev",
+      "installed_dir": "token-master__skillhub",
+      "version": "1.0.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 13,
+      "size_kb": 41.9,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "token-master",
+        "skill_id": null,
+        "market_name": "token节省大师",
+        "installed_at": "2026-09-13",
+        "owner_id": "598393",
+        "published_at_ver": "1.0.0"
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "installed_dir": "ui-ux-pro-max__skillhub",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 58,
+      "size_kb": 940.1,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "ui-ux-pro-max",
+        "skill_id": null,
+        "market_name": "UI/UX Pro Max",
+        "installed_at": "2026-09-13",
+        "owner_id": "kn7dzk42mb9ceh8sm1zdx51sws803c9b",
+        "published_at_ver": "0.1.0"
+      }
+    },
+    {
+      "name": "weather",
+      "installed_dir": "weather__skillhub",
+      "version": null,
+      "author": null,
+      "homepage": "https://wttr.in/:help",
+      "license_status": "undeclared",
+      "files": 4,
+      "size_kb": 4.0,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "weather",
+        "skill_id": null,
+        "market_name": "Weather",
+        "installed_at": "2026-09-13",
+        "owner_id": "kn70pywhg0fyz996kpa8xj89s57yhv26",
+        "published_at_ver": "1.0.0"
+      }
+    },
+    {
+      "name": "web-design-engineer",
+      "installed_dir": "web-design-engineer",
+      "version": "1.3.0",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 42,
+      "size_kb": 588.4,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "marketplace",
+        "slug": null,
+        "skill_id": "skill_2095057993326362624",
+        "market_name": "网页设计工程师",
+        "installed_at": "2026-09-12"
+      }
+    },
+    {
+      "name": "workbuddy-asar-skin-safe",
+      "installed_dir": "workbuddy-asar-skin-safe",
+      "version": null,
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 6,
+      "size_kb": 22.7,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": null
+    },
+    {
+      "name": "zhiming-annual-report",
+      "installed_dir": "zhiming-annual-report__skillhub",
+      "version": "1.0.4",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 4,
+      "size_kb": 8.6,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "zhiming-annual-report",
+        "skill_id": null,
+        "market_name": "八字流年报告",
+        "installed_at": "2026-09-13",
+        "owner_id": "605895",
+        "published_at_ver": "1.0.4"
+      }
+    },
+    {
+      "name": "zhiming-comprehensive",
+      "installed_dir": "zhiming-comprehensive__skillhub",
+      "version": "1.0.5",
+      "author": null,
+      "homepage": null,
+      "license_status": "undeclared",
+      "files": 4,
+      "size_kb": 8.3,
+      "consistent": true,
+      "excluded_over_1mb": [],
+      "notes": null,
+      "install_provenance": {
+        "source": "skillhub",
+        "slug": "zhiming-comprehensive",
+        "skill_id": null,
+        "market_name": "八字综合分析",
+        "installed_at": "2026-09-13",
+        "owner_id": "605895",
+        "published_at_ver": "1.0.5"
+      }
+    }
+  ],
+  "skipped_installs": [
+    {
+      "name": "find-skills",
+      "installed_dir": "find-skills__skillhub",
+      "note": "未重复收录：库内已有 vercel-labs/skills 上游固定版本（见 sources.lock.json）"
+    },
+    {
+      "name": "grill-me",
+      "installed_dir": "grill-me",
+      "note": "未重复收录：库内已有 mattpocock/skills 上游固定版本（见 sources.lock.json）"
+    },
+    {
+      "name": "(frontend-design 重复安装)",
+      "installed_dir": "114514__skillhub",
+      "note": "重复目录未收录（其 SKILL.md name=frontend-design，与 superdesign__skillhub 同技能）；保留文件更多的 superdesign 副本；注意：两副本均声明 'Complete terms in LICENSE.txt' 但均未随附 LICENSE.txt 文件"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "WorkBuddy 换肤",
+  "installedAt": 1789191586473,
+  "source": "marketplace",
+  "version": "3.1.2",
+  "skillId": "skill_2079402133322457088",
+  "examples_zh": [
+    "用WorkBuddy 换肤skill给我的WorkBuddy 换上桌面名为“star”图片的皮肤。"
+  ],
+  "description_zh": "专为WorkBuddy 桌面端打造的换肤技能。采用 asar 内联 CSS 注入毛玻璃质感界面，提供动态与静态两种背景模式自由切换。支持 macOS / Windows 双平台一键安装、秒级回滚，并内置安全备份与一键还原机制。让你的WorkBuddy拥有专属温柔质感与丝滑手感，焕新每日相伴的界面体验。",
+  "description_en": "WorkBuddy desktop theme customization service. Injects frosted-glass skin CSS into app.asar, with dynamic and static builds, supporting macOS and Windows one-click install and rollback.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/operation-platform/skill-icons/skill_2079402133322457088/198ac983867d07fd.jpg",
+  "iconLocalPath": "C:\\Users\\江晓\\.workbuddy\\skills\\pink-crystal-workbuddy-skin\\_icon.jpg",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/operation-platform/skill-icons/skill_2079402133322457088/198ac983867d07fd.jpg"
+}

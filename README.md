@@ -42,6 +42,14 @@ ivan-agent-skills/
 
 固定时间：2026-09-13。完整元数据见 `registry/sources.lock.json`。
 
+### 转载技能收录（WorkBuddy 用户级，28 个）
+
+除上述 4 个上游固定 Skill 外，本库另收录了用户在 WorkBuddy 中安装的全部 28 个技能
+（逐字节复制，来源市场/skillId/版本等溯源见 `registry/local-skills.lock.json`，
+清单与许可证状态见 `docs/local-skills.md`，许可证声明见 `THIRD_PARTY_NOTICES.md` 第 5 节）。
+收录时排除项：>1MB 的二进制素材（仅 pink-crystal-workbuddy-skin 的 2 个动态背景文件）；
+与上游固定版重复的 `find-skills`、`grill-me` 未重复收录。
+
 ## 部署位置
 
 四个 Skill 以相同内容部署至 `C:\Users\<user>\.agents\skills\<skill-name>\`（与 DSH 共享

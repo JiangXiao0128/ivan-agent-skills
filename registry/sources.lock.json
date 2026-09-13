@@ -2,7 +2,8 @@
   "library": "ivan-agent-skills",
   "version": "v0-phase2",
   "pinned_at": "2026-09-13",
-  "notes": "Each skill is pinned to an exact upstream commit. Copies in skills/ are byte-identical to the pinned upstream subtree, with the upstream LICENSE added when the skill subdirectory did not contain one. agent-handoff excludes upstream assets/readme/*.png (documentation images only).",
+  "local_skills_lock": "registry/local-skills.lock.json",
+  "notes": "Each skill is pinned to an exact upstream commit. Copies in skills/ are byte-identical to the pinned upstream subtree, with the upstream LICENSE added when the skill subdirectory did not contain one. agent-handoff excludes upstream assets/readme/*.png (documentation images only). A second collection of 28 WorkBuddy user-level transferred skills is locked in local_skills_lock.",
   "skills": [
     {
       "name": "find-skills",

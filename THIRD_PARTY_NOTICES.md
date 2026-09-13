@@ -107,3 +107,23 @@ LICENSE 的逐字节副本。
 
 本仓库自身的新增内容（README、AGENTS.md、registry、templates、docs、派生声明）
 由 IASL 项目维护者持有，同样以 MIT 许可证发布。
+
+---
+
+## 5. WorkBuddy 用户级转载技能（28 个）
+
+来源：`~/.workbuddy/skills/`（用户在 WorkBuddy 技能市场/skillhub 安装的技能），
+收录策略与逐项来源/许可证状态见 `registry/local-skills.lock.json` 与 `docs/local-skills.md`。
+
+- 许可证状态汇总：声明 MIT 的技能（code-review-and-quality、dev-expert、fullstack-dev）
+  按其声明保留；随附 LICENSE 文件的按文件保留；**其余技能未声明许可证**——本仓库仅作
+  个人使用目的收录，版权归各自原作者，不得再分发。
+- 特殊说明：
+  - `frontend-design`：SKILL.md 声明 "Complete terms in LICENSE.txt"，但安装目录未随附
+    LICENSE.txt 文件，故本仓库无法保留其许可证文本；如需完整条款请获取官方分发副本。
+  - `pink-crystal-workbuddy-skin`：两个 >1MB 的 base64 背景素材
+    （`assets/dynamic/skin.css`、`assets/dynamic/bg.b64.txt`）未收录，其余文件保留。
+  - `grilling`：来源为市场转载（skillId skill_2095263945412698112），内容与
+    mattpocock/skills 的 grilling 工作流同源；本库另存有 IASL 派生版本
+    `references/grilling.md`。
+- 未重复收录：`find-skills__skillhub` 与 `grill-me`（库内已有上游固定版本）。

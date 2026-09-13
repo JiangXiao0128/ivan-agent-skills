@@ -60,5 +60,150 @@
       ],
       "consistent": true
     }
+  },
+  "local_skills": {
+    "agent-browser": {
+      "consistent": true,
+      "files": 4,
+      "excluded_over_1mb": []
+    },
+    "anti-distill": {
+      "consistent": true,
+      "files": 6,
+      "excluded_over_1mb": []
+    },
+    "code-review-and-quality": {
+      "consistent": true,
+      "files": 2,
+      "excluded_over_1mb": []
+    },
+    "darwin-skill": {
+      "consistent": true,
+      "files": 20,
+      "excluded_over_1mb": []
+    },
+    "design-master": {
+      "consistent": true,
+      "files": 42,
+      "excluded_over_1mb": []
+    },
+    "dev-expert": {
+      "consistent": true,
+      "files": 81,
+      "excluded_over_1mb": []
+    },
+    "frontend-design": {
+      "consistent": true,
+      "files": 4,
+      "excluded_over_1mb": []
+    },
+    "fullstack-dev": {
+      "consistent": true,
+      "files": 11,
+      "excluded_over_1mb": []
+    },
+    "grilling": {
+      "consistent": true,
+      "files": 2,
+      "excluded_over_1mb": []
+    },
+    "humanizer": {
+      "consistent": true,
+      "files": 5,
+      "excluded_over_1mb": []
+    },
+    "impeccable": {
+      "consistent": true,
+      "files": 32,
+      "excluded_over_1mb": []
+    },
+    "meihua-yishu": {
+      "consistent": true,
+      "files": 15,
+      "excluded_over_1mb": []
+    },
+    "ontology": {
+      "consistent": true,
+      "files": 7,
+      "excluded_over_1mb": []
+    },
+    "pink-crystal-workbuddy-skin": {
+      "consistent": true,
+      "files": 19,
+      "excluded_over_1mb": [
+        "assets/dynamic/bg.b64.txt",
+        "assets/dynamic/skin.css"
+      ]
+    },
+    "proactive-agent": {
+      "consistent": true,
+      "files": 17,
+      "excluded_over_1mb": []
+    },
+    "qt-visual-verification": {
+      "consistent": true,
+      "files": 1,
+      "excluded_over_1mb": []
+    },
+    "self-improvement": {
+      "consistent": true,
+      "files": 19,
+      "excluded_over_1mb": []
+    },
+    "self-improving-proactive-agent": {
+      "consistent": true,
+      "files": 17,
+      "excluded_over_1mb": []
+    },
+    "singlefile-html-audit-fix": {
+      "consistent": true,
+      "files": 1,
+      "excluded_over_1mb": []
+    },
+    "skill-vetter": {
+      "consistent": true,
+      "files": 2,
+      "excluded_over_1mb": []
+    },
+    "summarize": {
+      "consistent": true,
+      "files": 6,
+      "excluded_over_1mb": []
+    },
+    "token-efficient-dev": {
+      "consistent": true,
+      "files": 13,
+      "excluded_over_1mb": []
+    },
+    "ui-ux-pro-max": {
+      "consistent": true,
+      "files": 58,
+      "excluded_over_1mb": []
+    },
+    "weather": {
+      "consistent": true,
+      "files": 4,
+      "excluded_over_1mb": []
+    },
+    "web-design-engineer": {
+      "consistent": true,
+      "files": 42,
+      "excluded_over_1mb": []
+    },
+    "workbuddy-asar-skin-safe": {
+      "consistent": true,
+      "files": 6,
+      "excluded_over_1mb": []
+    },
+    "zhiming-annual-report": {
+      "consistent": true,
+      "files": 4,
+      "excluded_over_1mb": []
+    },
+    "zhiming-comprehensive": {
+      "consistent": true,
+      "files": 4,
+      "excluded_over_1mb": []
+    }
   }
 }
