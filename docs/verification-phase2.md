@@ -29,14 +29,17 @@
 来源版本、来源URL、许可证、收藏、评价、验证状态、验证记录、验证日期字段；
 四条真实记录已录入（验证状态均为「已验证」，验证日期 2026-09-13），并经重读核对一致。
 
-### B. GitHub 远端一致性（⏳ 待用户完成一步推送后核验）
+### B. GitHub 远端一致性（✅ PASS）
 
-- 状态：私有仓库 `JiangXiao0128/ivan-agent-skills` 已创建（空仓库）。
-- 限制说明：GitHub 集成令牌无创建仓库权限（403），且本环境无存储凭据、仓库总量 614 KB 不宜经
-  接口逐文件推送，故采用本地 `git push`（用户终端完成一次 GitHub 认证）。
-- 推送后核验方法：`git fetch origin && git diff --stat origin/main main`（应为空）且
-  `git ls-remote origin main` SHA == 本地 `git rev-parse HEAD`。
-- 当前状态：**待用户执行 `git push -u origin main` 后核验**（见下方核验记录）。
+- 私有仓库：`JiangXiao0128/ivan-agent-skills`（main 分支）。
+- 过程说明：GitHub 集成令牌无创建仓库权限（403），且本环境无存储凭据、仓库总量 614 KB 不宜经
+  接口逐文件推送，故由用户终端执行一次 `git push -u origin main` 完成（2026-09-13）。
+- 核验记录（三项全部通过）：
+  1. **SHA 一致**：`git ls-remote origin main` = `6d56505b0467654a85640b4741947ff351945bcd`
+     = 本地 `git rev-parse HEAD`。
+  2. **内容一致**：`git fetch origin` 后 `git diff main FETCH_HEAD` 输出为空（exit 0）。
+  3. **清点一致**：远端树 66 个文件 = 本地树 66 个文件（`git ls-tree -r`）。
+- 结论：GitHub 远端与本地仓库完全一致，git 历史同源（本地 push，非 API 重放）。
 
 ### C. 源与副本一致性方法说明
 
