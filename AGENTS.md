@@ -39,6 +39,11 @@
 ## 提交纪律
 
 - 提交前必须通过：`git diff --cached --check`（无空白错误/冲突标记）。
-- 禁止提交：`.staging/`、临时下载物、二进制资产（除非明确登记）。
+  **豁免范围**：`skills/` 下逐字节第三方副本不作空白检查（Markdown 尾随双空格是
+  上游内容的硬换行语义，修改即破坏逐字节一致性）；门禁仅适用于本库自撰路径
+  （README、AGENTS、registry、references、templates、docs 等）。
+  自撰路径检查命令：
+  `git diff --cached --check -- README.md AGENTS.md .gitignore THIRD_PARTY_NOTICES.md registry references templates docs`
+- 禁止提交：`.staging/`、临时下载物、>1MB 二进制资产（除非明确登记豁免理由）。
 - 提交信息建议格式：`skills(<name>): pin <owner/repo>@<short-sha>` 或
   `registry: refresh manifest`。
