@@ -1,0 +1,8 @@
+name: context_engineering
+title: Context Engineering
+description: Curate what an agent sees, when it sees it and how it is structured, using a five-layer context hierarchy from persistent rules down to the current error. Use when starting a session or project, switching tasks, setting up rules files or memory governance, handing work between sessions or environments, or when agent output quality degrades, drifts from conventions or hallucinates APIs.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

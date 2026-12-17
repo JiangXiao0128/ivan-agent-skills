@@ -1,0 +1,8 @@
+name: markitdown_tool
+title: MarkItDown Tool
+description: Convert local files (PDF, DOCX, PPTX, XLSX and other document formats) to Markdown with the isolated markitdown install, for ingestion, summarization and downstream text processing. Local files only, never untrusted URLs.
+category: Development
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

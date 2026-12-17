@@ -1,0 +1,8 @@
+name: frontend_design
+title: Frontend Design
+description: Give distinctive, intentional visual design direction when building or restyling a web page, app UI, space, dashboard, portfolio, game or IP site, merging or splitting a set of spaces, or when a design looks generic or templated, checking the user's written design record before treating a passing spec as settled.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

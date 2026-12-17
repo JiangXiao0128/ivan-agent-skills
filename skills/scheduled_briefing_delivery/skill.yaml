@@ -1,0 +1,8 @@
+name: scheduled_briefing_delivery
+title: Scheduled Briefing Delivery
+description: Read before delivering any scheduled or proactive briefing, news push or lesson, and deliver it in the exact language variety and script the user asked for, with every promised item and source link verified in the delivered text itself.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

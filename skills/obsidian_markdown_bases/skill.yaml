@@ -1,0 +1,8 @@
+name: obsidian_markdown_bases
+title: Obsidian Markdown and Bases
+description: Create and edit Obsidian Flavored Markdown notes and Obsidian Bases (.base) database views as plain text files. Use whenever the user works with an Obsidian vault or mentions wikilinks, embeds, callouts, frontmatter properties, tags, Bases, table or card or kanban views, filters, formulas or summaries, or wants notes and worldbuilding or archive data kept in local open-format files.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

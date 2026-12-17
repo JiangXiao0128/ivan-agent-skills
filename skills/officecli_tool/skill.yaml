@@ -1,0 +1,8 @@
+name: officecli_tool
+title: OfficeCLI Tool
+description: Create, read, edit, render and validate Word docx, Excel xlsx and PowerPoint pptx files with the isolated OfficeCLI binary at ~/workspace/tools/officecli/officecli (v1.0.165) - resume, reports, decks, spreadsheets, render-look-fix loop. Never run officecli install/skills/mcp registration.
+category: Documents
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

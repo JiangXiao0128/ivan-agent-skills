@@ -1,0 +1,8 @@
+name: memory_claim_audit
+title: Memory Claim Audit 记忆主张逐条核实
+description: Fact-check persistent memory claim by claim - inventory memory and instruction files, split them into atomic claims, verify each against Notion, GitHub, and local project files, and report a verdict table (confirmed, stale, wrong, contradiction, preference, unverifiable) with a re-checkable receipt for every verdict. Report only, never auto-edit or delete memory; no evidence means unverifiable, never wrong. Use when acting on possibly outdated notes, after large changes, or for periodic memory governance. Method adapted from brenbuilds1/skills memory-audit (MIT), self-built; pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

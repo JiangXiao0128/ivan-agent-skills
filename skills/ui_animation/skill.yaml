@@ -1,0 +1,8 @@
+name: ui_animation
+title: UI Animation (quiet motion, Humanistic Glass)
+description: Design, implement and review UI motion - duration and easing defaults, interruptible CSS transitions over keyframes, springs with restraint, gesture/drag with velocity handoff, overlay continuity from the trigger, and prefers-reduced-motion handled in CSS and JS. Tuned to the user's Humanistic Glass rules - glass floating chrome may move, solid content mostly should not, high-frequency actions get little or no motion, no glow or looping decoration. Use when adding or fixing animation, transitions, drawers/menus/popovers, drag interactions, or when motion feels sluggish, jumpy or cheap. Adapted from the single ui-animation skill in mblode/agent-skills (MIT); its recording-measurement scripts and interface-sound material are not adopted.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

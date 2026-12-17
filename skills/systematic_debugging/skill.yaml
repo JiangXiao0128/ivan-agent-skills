@@ -1,0 +1,8 @@
+name: systematic_debugging
+title: Systematic Debugging
+description: Debug by root-cause phases instead of guessing, and verify before declaring anything fixed, adapted for Muse work including UE demo and terminal fake-fix traps.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: book_to_skill
+title: Book to Skill
+description: Turn a book or document the user owns (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) into a structured on-demand agent skill - frameworks, mental models, decision rules, anti-patterns, per-chapter files, glossary and cheatsheet - for study, reference while working, or narrated chapter briefings. Official virgiliojr94/book-to-skill adaptation; never use fork re-uploads or pirated-book search.
+category: Knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: acestep_music
+title: ACE-Step Music Generation (docs only, no cloud account)
+description: Generate BGM, sound atmosphere and IP score with ACE-Step 1.5 on the user's own Modal or RunPod GPU endpoint - account and payment authorization gate, per-batch budget, multi-take records, mandatory human listening review before publishing, and copyright/commercial-terms verification. Adapted from digitalsamba/agent-video-toolkit acestep (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible. Skill text only - no account registered, no money spent.
+category: Audio
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

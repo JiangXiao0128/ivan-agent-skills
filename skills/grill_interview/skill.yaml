@@ -1,0 +1,8 @@
+name: grill_interview
+title: Grill Interview 三模式（拷问/审计/关闭）
+description: Interview that stress-tests a plan, design, or idea to actual decision closure - design-tree frontier questioning one question at a time with brakes, mechanism chain (phenomenon to mechanism to evidence to counterexample to cost), anti-sycophancy and anti-anchoring audit, verbatim/source/inference/tentative-recommendation grading, and a decision record with dissent, riskiest assumption, and reopen condition. Use for grill requests, IP interviews, LT design interviews, Linmiu requirements. Adapted from mattpocock/skills, magnus919/agent-skills product-discovery, micaelcf/ef-harness (all MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

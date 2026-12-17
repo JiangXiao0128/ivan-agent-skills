@@ -1,0 +1,8 @@
+name: academic_integrity_writing
+title: Academic Integrity Writing
+description: Write and revise academic work behind integrity gates - verified citations, claim-level source checks, anti-sycophancy review, and human authorship - inspired by academic-research-skills without copying its text.
+category: Academic
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

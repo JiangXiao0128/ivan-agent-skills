@@ -1,0 +1,8 @@
+name: gamedev_engine_router
+title: Gamedev Engine Router
+description: Identify the game engine from project fingerprints (UE, Unity, Godot, Web) before answering, then load only the minimum engine-specific knowledge so conventions from one engine never leak into another.
+category: Game Development
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: ui_ux_audit
+title: UI/UX Audit (measured, fixed severity table)
+description: Audit a rendered interface by measuring it instead of reasoning about it - three widths (360/768/1280), light and dark, every view and every state (loading/empty/error), screenshots actually looked at, keyboard walk and click census on local/test pages only, findings scored with one fixed severity table (Blocker/Critical/Warning/Polish) so two audits agree. Use when asked to audit, review, check or critique a page, space, dashboard or flow, or whether it is ready to ship. Audit only - no build mode, no style library; visual direction stays with the user's Humanistic Glass record. Adapted audit-side only from EnchStyle/ui-ux-audit-skill (MIT); upstream scripts are not vendored and clicking measurement never runs on logged-in or production pages.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: game_studio_workflow
+title: Game Studio Workflow
+description: Run game work on a light studio skeleton - one-page brief freeze, prototype first, cut list, smoke-check and playtest evidence, scope-check, and canon separated from production - without importing a 49-agent template.
+category: Game Development
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

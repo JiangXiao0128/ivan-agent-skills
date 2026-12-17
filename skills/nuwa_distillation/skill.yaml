@@ -1,0 +1,8 @@
+name: nuwa_distillation
+title: Nuwa Distillation
+description: Distill a public figure's or a topic's thinking into mental models, decision heuristics, expression patterns and honest limits from public sources only, with extrapolation clearly separated from the person's actual views.
+category: Research
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: skillspector_tool
+title: SkillSpector Skill Security Scan
+description: Scan any third-party AI agent skill with NVIDIA SkillSpector before installing it - static analysis for prompt injection, data exfiltration, privilege escalation, supply-chain and MCP risks, 0-100 risk score with install recommendation. Use whenever the user shares a skill link or asks to install, audit or vet a third-party skill, MCP server or agent plugin. Static --no-llm mode by default so skill contents are never sent to a model provider. Adapted from NVIDIA/SkillSpector (Apache-2.0); isolated venv tool at ~/workspace/tools/skillspector.
+category: Security
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

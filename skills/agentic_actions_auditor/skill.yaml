@@ -1,0 +1,8 @@
+name: agentic_actions_auditor
+title: Agentic Actions Auditor
+description: Audit CI workflows that run AI agents for prompt-injection paths - attacker-controlled input reaching an agent with elevated permissions - as a checklist to enable when automation goes live.
+category: Security
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

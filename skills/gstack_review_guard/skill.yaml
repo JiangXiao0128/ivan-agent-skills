@@ -1,0 +1,8 @@
+name: gstack_review_guard
+title: gstack Review Panel, Destructive-Command Guard, Office-Hours
+description: Multi-perspective diff review (correctness/security/data/performance/boundary) with blocking-vs-nit grading, a destructive-command confirmation guard, and office-hours idea questioning before building. Adapted from garrytan/gstack; pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

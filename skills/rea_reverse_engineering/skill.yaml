@@ -1,0 +1,8 @@
+name: rea_reverse_engineering
+title: REA Reverse Engineering
+description: Reverse engineer shipped binaries, Electron/JavaScript apps, APKs, .NET assemblies, firmware and captures with REA-style evidence routing - explain features, compare versions, decompile - only for lawful research on software the user owns or is authorized to examine. Skip for ordinary source-repository analysis.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

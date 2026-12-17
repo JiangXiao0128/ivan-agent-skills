@@ -1,0 +1,8 @@
+name: diagram_design
+title: Diagram Design
+description: Create editorial-quality diagrams as one self-contained HTML file with inline SVG - architecture, flowchart, sequence, state machine, ER/data model, timeline, swimlane, quadrant, tree, org chart, layer stack, Venn, pyramid/funnel, treemap, heatmap, bar, waterfall, line, Gantt, scatter, Sankey, fishbone, kanban, user journey, dependency graph, UML class and database schema - styled to the user's Humanistic Glass aesthetic (warm porcelain light / obsidian dark, burgundy accent, serif titles), exportable to SVG/PNG for thesis, slides and docs. Adapted from official cathrynlavery/diagram-design; no Mermaid-default look.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

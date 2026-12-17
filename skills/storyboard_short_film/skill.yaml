@@ -1,0 +1,8 @@
+name: storyboard_short_film
+title: Storyboard Short Film
+description: Produce a multi-segment generated short film that follows the user's storyboard timings, world rules, character references and continuity instead of generating first and checking later.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

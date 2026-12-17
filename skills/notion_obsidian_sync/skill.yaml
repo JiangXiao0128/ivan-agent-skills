@@ -1,0 +1,8 @@
+name: notion_obsidian_sync
+title: Notion to Obsidian Sync (read-only pull, write-back not authorized)
+description: Pull Notion databases and page bodies into an Obsidian vault as Markdown with frontmatter properties - body pull-only, property push/bidirectional exists upstream but is disabled until the user grants new write authorization; conflict, dedupe by page id, and attachment handling rules. Adapted from uppinote20/obsidian-auto-note-importer (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible. Skill text only - nothing installed into Obsidian, Notion stays read-only.
+category: Knowledge Management
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

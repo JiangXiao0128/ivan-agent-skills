@@ -1,0 +1,8 @@
+name: liquid_glass_ui
+title: Liquid Glass UI (Humanistic Glass)
+description: Real-refraction liquid glass for web UI - WebGL/SVG-displacement glass that bends the backdrop at its edge instead of a blurred rectangle, for floating toolbars, command palettes, drawers, menus and temporary overlays. Use when building or restyling Muse spaces, Linmiu or other project frontends and the user wants liquid glass, glassmorphism, frosted floating chrome, or Apple-style glass panels. Glass is interaction material only, never whole-page background or content cards. Adapted from dashersw/liquid-glass-js (MIT) with millkivey/liquid-glass (MIT) as alternative; styled to the user's Humanistic Glass spec.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

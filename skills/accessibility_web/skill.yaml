@@ -1,0 +1,8 @@
+name: accessibility_web
+title: Web Accessibility — WCAG 2.2 AA, Contrast, Keyboard and Focus
+description: Audit web surfaces against WCAG 2.2 AA - local axe pass, keyboard/focus walk, measured contrast in light and dark themes, glass-material failure points, ARIA and form discipline. Adapted from Community-Access/accessibility-agents web subset (no GLOW external service, no edit-gate hook); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: UI/UX
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

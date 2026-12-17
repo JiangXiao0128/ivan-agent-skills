@@ -1,0 +1,8 @@
+name: skill_creator
+title: Skill Creator
+description: Create, edit, evaluate and improve Muse custom skills with test prompts, with-skill vs baseline A/B runs, trigger-rate checks and description optimization. Use whenever the user wants to turn a workflow into a skill, add or install a custom skill, fix a skill that does not trigger or triggers too often, benchmark whether a skill actually helps, or review skill quality before keeping it.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

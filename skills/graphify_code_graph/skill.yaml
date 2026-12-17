@@ -1,0 +1,8 @@
+name: graphify_code_graph
+title: Graphify Code Graph
+description: Build and query a local code-only knowledge graph of a codebase with the isolated graphify install, with LLM backends disabled, to answer structure, call-path and impact questions with source locations.
+category: Development
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

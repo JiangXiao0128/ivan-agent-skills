@@ -1,0 +1,8 @@
+name: video_shotcraft
+title: Video Shotcraft Product Promo
+description: Make cinematic product promo videos from real page captures using 124 shot recipe cards (150 shots), beat sync and sound design, rendered with Remotion to an editable MP4 plus source, with JianYing/CapCut CN export. Use for game demo, graduation-project or product promos, single shot-card effects, and finding or aligning sound effects in an existing promo. Adapted from Vincentwei1021/video-shotcraft (Apache-2.0); Remotion is free for individuals and small teams, companies may need a paid Remotion licence.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

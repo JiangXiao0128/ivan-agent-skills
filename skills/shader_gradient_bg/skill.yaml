@@ -1,0 +1,8 @@
+name: shader_gradient_bg
+title: Shader Gradient Background (Humanistic Glass)
+description: Animated WebGL shader gradient backgrounds - low-saturation warm flowing mesh gradients behind solid content surfaces, designed to be refracted by liquid-glass floating overlays. Use when building or restyling Muse spaces, Linmiu or other project frontends and the user wants a living gradient background, mesh gradient, shader backdrop or ambient colour field. Never SaaS rainbow, never behind long-form text at full strength. Sources Paper Shaders @paper-design/shaders (Apache-2.0) and gradient-gl (MIT); styled to the user's Humanistic Glass spec.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

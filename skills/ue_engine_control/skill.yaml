@@ -1,0 +1,8 @@
+name: ue_engine_control
+title: UE Engine Control via MCP (EngineWire / ue-mcp, docs only, not connected)
+description: Guide for controlling Unreal Editor through an MCP plugin - pick EngineWire for UE up to 5.8 or db-lyon/ue-mcp for 5.9/rollback (never both), project-copy plus version-control read-only first, token treated as a password, level/Blueprint work with PIE screenshot self-check and rollback. Adapted from ChiR24/Unreal_mcp (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible. Skill text only - no MCP installed, no project connected.
+category: Game Development
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

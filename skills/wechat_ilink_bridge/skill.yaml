@@ -1,0 +1,8 @@
+name: wechat_ilink_bridge
+title: WeChat iLink Bridge
+description: Audit-gated guide for connecting Muse to WeChat via Tencent's official iLink/ClawBot bot channel, with owner-only handling, credential isolation and no connection until the user personally scans and binds.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

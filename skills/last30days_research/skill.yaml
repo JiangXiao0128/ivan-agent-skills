@@ -1,0 +1,8 @@
+name: last30days_research
+title: Last 30 Days Research
+description: Research a topic's recent community signals from zero-config public sources only (Reddit, Hacker News, GitHub, Polymarket and similar), scored by engagement with source and time-window labels, never by reading browser cookies or logged-in sessions.
+category: Research
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

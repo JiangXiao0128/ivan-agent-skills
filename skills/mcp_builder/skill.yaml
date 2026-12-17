@@ -1,0 +1,8 @@
+name: mcp_builder
+title: MCP Builder
+description: Design, build, test and evaluate a Model Context Protocol (MCP) server or Muse custom connector that exposes an external API or local data source as well-designed tools. Use whenever the user wants to write an MCP server, connect a new service or data source to an agent, design tool schemas and annotations, or create evaluation questions that prove an agent can actually use the server.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

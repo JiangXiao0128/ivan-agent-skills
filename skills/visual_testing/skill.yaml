@@ -1,0 +1,8 @@
+name: visual_testing
+title: Visual Testing — Local Playwright Baselines Against Style Drift
+description: Local Playwright screenshot baselines to catch silent style drift in spaces and frontends - deterministic fixtures, masking dynamic content, both themes and key widths, baseline updates only with human confirmation, personal-data screenshots never uploaded. Adapted from petrkindlmann/qa-skills visual-testing (hosted services excluded); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

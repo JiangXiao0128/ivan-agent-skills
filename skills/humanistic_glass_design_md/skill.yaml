@@ -1,0 +1,8 @@
+name: humanistic_glass_design_md
+title: Humanistic Glass DESIGN.md (token source of truth)
+description: Keep the user's Humanistic Glass design system as one machine-readable DESIGN.md - YAML tokens plus rationale - and guard it with lint (broken references, WCAG contrast, orphaned tokens) and token-level diff against regressions. Use when starting a space/project UI, before building or restyling any frontend, when design values drift between screens or sessions, or when checking whether a design change is a decision or an accident. Warm porcelain light / obsidian dark following the system, glass only as interaction overlay, serif reading / sans UI / mono numerals, one accent at a time. Format adopted from google-labs-code/design.md (Apache-2.0) with a bundled Humanistic Glass template; candidate hex values, the user's written design log governs.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

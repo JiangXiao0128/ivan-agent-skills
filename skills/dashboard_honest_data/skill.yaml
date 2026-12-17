@@ -1,0 +1,8 @@
+name: dashboard_honest_data
+title: Dashboard Honest Data — Curves and Numbers That Do Not Lie
+description: Honest-data principles for health/bookkeeping notebooks and other data surfaces - missing records never plotted as zero, no loud percentages on tiny bases, truthful axes and gaps, empty/tiny/stale/error states, three-width screenshot QA. Visual style follows Humanistic Glass. Adapted from abdiraimov-otabek/dashboard-design-skill principles only (upstream promotional sign-off excluded); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: UI/UX
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

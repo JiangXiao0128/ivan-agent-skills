@@ -1,0 +1,8 @@
+name: playwright_cli_testing
+title: Playwright CLI Testing
+description: Drive a real browser from the terminal with the isolated playwright-cli install to verify web UIs repeatably, using only a disposable test profile and never the user's logged-in browser state or cookies.
+category: Development
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

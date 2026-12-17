@@ -1,0 +1,8 @@
+name: hyperframes
+title: HyperFrames HTML Video
+description: Create and edit deterministic videos as HTML compositions - data-start/data-duration/data-track-index timeline attributes, paused seekable GSAP animation registered on window.__timelines, frame-by-frame headless Chrome render to MP4 via the HyperFrames CLI (npx hyperframes init/lint/check/preview/render). Use for title sequences, caption/typography animation, explainers, product intros, data-viz video and precise layout-controlled short films that complement generative video. Adapted from official heygen-com/hyperframes (Apache-2.0); rendering needs Node 22+, FFmpeg and headless Chrome, fetched on demand only.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

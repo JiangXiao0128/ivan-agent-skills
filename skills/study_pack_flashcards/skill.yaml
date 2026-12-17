@@ -1,0 +1,8 @@
+name: study_pack_flashcards
+title: Study Pack Flashcards
+description: Turn supplied study material into a study pack with notes, quizzes and flashcards where every question carries a verbatim source quote, using Muse itself instead of any external LLM key.
+category: Education
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

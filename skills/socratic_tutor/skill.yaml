@@ -1,0 +1,8 @@
+name: socratic_tutor
+title: Socratic Tutor 苏格拉底式辅导
+description: Structured Socratic tutoring to genuine mastery when the user asks to be taught, quizzed, or drilled - diagnostic placement at a cross-exam zero-basis baseline, a 0-5 skill map rendered sparingly, one question at a time, wrong answers narrowed to expose the contradiction before any explanation, teach-first allowed on request, spaced re-testing, and strict evidence gates for level-ups. Not for one-off explain-X questions. Adapted from janestreet/agent_skills socratic-tutor (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Education
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
