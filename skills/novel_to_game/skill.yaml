@@ -1,0 +1,8 @@
+name: novel_to_game
+title: Novel To Game
+description: Adapt a novel/story into a playable game - source bible with citations, gameplay comparison, design/art docs frozen before build, local-tool build, new-player blind playtest. Use for 命典 novel/game/animation conversion and story IP prototypes.
+category: Game
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: rederive_code
+title: Rederive Code
+description: Learn/explain AI-written or open-source code by re-deriving design decisions Socratically - root problem, 5-10 decision map, one question at a time, no direct explanation first. Use for graduation defense, interview prep, explaining demo/毕设 code.
+category: Learning
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

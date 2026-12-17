@@ -1,0 +1,8 @@
+name: skill_distill_loop
+title: Skill Distill Loop
+description: Distill a good agent session into a skill a cheaper/smaller model can follow - teacher writes skill, student trials on fresh state, compare, fix first divergence, 3 trials per version. Use for LA self-distillation method, skill creation, cross-agent (dsh/Codex/WorkBuddy) adaptation.
+category: Agent
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

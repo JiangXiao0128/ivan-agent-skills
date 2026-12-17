@@ -1,0 +1,8 @@
+name: opengame_craft
+title: OpenGame Craft
+description: Game craft and QA handbooks adapted from OpenGame - level, 3C, animation, balance, headless playtest and publish checks for UE/Unity/web demo work. Use for boss demo, 命典 game prototype, game QA or remix planning. Extract only, no cloud account, no monetization publishing without approval.
+category: Game
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

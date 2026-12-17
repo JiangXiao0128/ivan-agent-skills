@@ -1,0 +1,8 @@
+name: memory_compression
+title: Memory Compression
+description: Cross-session memory compression mechanisms borrowed from claude-mem - capture, compress, retrieve relevant context, with telemetry off and existing memory governance supreme. Use when designing Linmiu memory, session handoff, context compression. Mechanism only, do not install claude-mem.
+category: Memory
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

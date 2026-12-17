@@ -1,0 +1,8 @@
+name: rea_video
+title: REA Video Breakdown
+description: Reverse-engineer a video shot by shot - filmed vs AI-generated vs coded, camera, timing, sound, remake plan in layered VIDEO.md style. Use for Douyin videos shared, short film reference, IP shorts, ad/product video remake. Full transcript first, then breakdown.
+category: Video
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
