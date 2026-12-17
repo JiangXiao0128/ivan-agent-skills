@@ -152,3 +152,24 @@ Agent 技能根目录约定一致）。库内 `skills/` 为源真值（source of
 | wayfinder_planning | Muse 同步 2026-12-17 第二批 | Plan a huge, foggy effort bigger than one agent session as a shared map of decision tickets: name the destination, chart the frontier, keep not-yet-specified fog separate from out-of-scope, resolve one decision ticket pe | `skills/wayfinder_planning/` |
 | workflow_loop_spec | Muse 同步 2026-12-17 第二批 | Specify recurring workflows by grilling: find loops in the user's life worth delegating, define trigger, checkpoint placement (push right), and the decision-ready brief, until an implementer could build it without asking | `skills/workflow_loop_spec/` |
 | writing_process | Muse 同步 2026-12-17 第二批 | Writing from raw material in two phases: explore (mine fragments without structure, hunt the leading word) then exploit (assemble beats or shape paragraph by paragraph, grounding every concept before leaning on it). Use  | `skills/writing_process/` |
+
+## Muse 同步 Skill 第四批（2026-12-17 深夜）
+
+小帆从 2026 stars 前50 选的 14 个新摘取（taste-skill 已在第二批摘为 taste_calibration，本批核验不重建）：karpathy_discipline、ponytail_reuse、design_md_reference、emil_ui_details、adhd_action_first、agent_reach_guardrails、autoresearch_experiments、rtk_output_compression、cli_anything_builder、orca_isolated_pilot、career_ops_jobsearch、humanizer_prose、how_to_live_better_mining、marketing_sales_skills。全部自有措辞 guidance-only，装前 SkillSpector 静态 --no-llm 扫描报分（Agent-Reach/ponytail/emil/i-have-adhd 上游 100 只摘思路不装原文/hooks/二进制；orca 仅隔离试点评估不装主力机；Agent-Reach 登录墙 cookie 机制明确拒绝）。第三批 6 个（opengame_craft、rea_video、novel_to_game、rederive_code、skill_distill_loop、memory_compression）已于同日晚些同步，commit 349432b。Codex 兼容；dsh/WorkBuddy 不兼容时 REA 适配。
+
+| Skill | 路径 |
+|---|---|
+| karpathy_discipline | `skills/karpathy_discipline/` |
+| ponytail_reuse | `skills/ponytail_reuse/` |
+| design_md_reference | `skills/design_md_reference/` |
+| emil_ui_details | `skills/emil_ui_details/` |
+| adhd_action_first | `skills/adhd_action_first/` |
+| agent_reach_guardrails | `skills/agent_reach_guardrails/` |
+| autoresearch_experiments | `skills/autoresearch_experiments/` |
+| rtk_output_compression | `skills/rtk_output_compression/` |
+| cli_anything_builder | `skills/cli_anything_builder/` |
+| orca_isolated_pilot | `skills/orca_isolated_pilot/` |
+| career_ops_jobsearch | `skills/career_ops_jobsearch/` |
+| humanizer_prose | `skills/humanizer_prose/` |
+| how_to_live_better_mining | `skills/how_to_live_better_mining/` |
+| marketing_sales_skills | `skills/marketing_sales_skills/` |

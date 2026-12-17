@@ -1,0 +1,8 @@
+name: agent_reach_guardrails
+title: Agent Reach Guardrails
+description: Guidance-only guardrails for reading login-walled, video and Chinese platforms (Xiaohongshu, Bilibili, X, Reddit, Xueqiu, Boss, LinkedIn) - public/share links first, official APIs second, no cookie extraction or session copying, no logged-in scraping without explicit per-use user approval, account-ban and ToS risk assessment before any channel is enabled. Adapted from Panniantong/Agent-Reach (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Research
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

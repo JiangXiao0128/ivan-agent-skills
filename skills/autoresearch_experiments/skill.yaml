@@ -1,0 +1,8 @@
+name: autoresearch_experiments
+title: Autoresearch Experiments
+description: Guidance for overnight single-GPU LLM training experiment loops - one editable train file, fixed time budget, one validation metric, keep-or-discard ledger, scaled-down settings for Kaggle quota or an RTX 3060 6GB laptop, never disable agent permissions, exam and mainline work first. Adapted from karpathy/autoresearch (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: ML
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

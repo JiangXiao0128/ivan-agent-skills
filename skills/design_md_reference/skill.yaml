@@ -1,0 +1,8 @@
+name: design_md_reference
+title: DESIGN.md Reference Library (structure, not skin)
+description: Use a library of analysed DESIGN.md templates as structural reference without copying any brand - imitate the anatomy (role-based tokens with references, usage rules, component inventory with states, responsive behaviour, iteration guide, declared known gaps), choose templates by structural affinity, compare two or three for one problem and extract the decision rather than the value, then translate it into the user's Humanistic Glass tokens which always govern. Covers make-it-look-like-X requests, licensed-font substitutes, and the ban on transferring brand identity into spaces, demo, graduation project or IP work. Adapted from VoltAgent/awesome-design-md (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

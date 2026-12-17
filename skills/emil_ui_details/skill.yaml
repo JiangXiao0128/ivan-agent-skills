@@ -1,0 +1,8 @@
+name: emil_ui_details
+title: Emil UI Details (invisible correctness, worst-case data)
+description: The non-motion detail discipline that makes interfaces feel right - tabular numbers and locale formatting, relative time switching to absolute dates, plural rules, heading tracking and line-length caps, worst-case-data stress testing through the real data boundary (long names, unbreakable emails, missing fields, 0/1/huge counts, broken avatars) with the flex-shrink and min-width causes behind most breaks, per-field wrap/truncate/clamp decisions, good defaults over options, tonal cohesion, press-on-pointer-down feedback, and before/after/why review rows. Motion itself stays with ui_animation under Humanistic Glass. Adapted from emilkowalski/skills (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

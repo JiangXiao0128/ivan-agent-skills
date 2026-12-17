@@ -1,0 +1,8 @@
+name: karpathy_discipline
+title: Karpathy Discipline (assumptions, surgical diffs, verifiable goals)
+description: Behavioural discipline for non-trivial coding, refactoring, debugging and review - surface assumptions and competing interpretations before building on a guess, write the smallest solution that fully solves the stated problem with no speculative features or single-use abstractions, keep diffs surgical with every changed line tracing to the request and no drive-by refactoring, and turn vague tasks into verifiable goals with a test or repro that fails before and passes after. Trivial reversible edits skip the ceremony. Adapted from multica-ai/andrej-karpathy-skills (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: humanizer_prose
+title: Humanizer Prose (remove AI-sounding writing, preserve meaning)
+description: Edit prose that sounds AI-generated so it reads like its writer - cut staged not-X-but-Y contrasts, dramatic one-line closers, forced triads, dash chains, inflated significance, sales language, stock AI words, decorative bold/headings and chatbot residue - while preserving facts, claims, citations, numbers and voice. Use for 简历润色, 论文改写, 小说/文案去AI味, humanize, 去AI腔. Never invent facts, and never use it to disguise AI authorship where disclosure is required. Adapted from blader/humanizer (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

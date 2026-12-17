@@ -1,0 +1,8 @@
+name: how_to_live_better_mining
+title: HowToLiveBetter Mining (evidence-graded life handbook as素材源)
+description: Mine 《高性价比人生指南》 (785 evidence-graded life decisions) as a素材 source for journal nudges, podcast fragments and 该不该/值不值/划不划算 questions - locate the exact chapter and item, quote its cost, benefit, evidence grade A/B/C and source, keep the four currencies (寿命/时间精力/金钱/人身自由) unconverted, and attribute under CC BY 4.0. Guidance only - the handbook itself is not vendored, and nothing is answered from memory when the text was not actually read. Adapted from eternity4719/HowToLiveBetter (CC BY 4.0 content, MIT code); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: rtk_output_compression
+title: RTK Output Compression
+description: Token-saving command-output compression discipline without installing any binary, hook or proxy - failures-only test output, compact git status/diff/log, grouped lint errors, counted tree/grep results, raw output always recoverable, exit codes preserved, savings measured honestly. Adapted from rtk-ai/rtk (Apache-2.0 core, BUSL-1.1 engine/proxy not adopted); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

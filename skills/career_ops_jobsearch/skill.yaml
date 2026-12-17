@@ -1,0 +1,8 @@
+name: career_ops_jobsearch
+title: Career Ops Job Search (posting scoring, CV tailoring, tracking)
+description: Evaluate job postings against the user's real CV, score fit with evidence and gaps, tailor resume and cover letter without fabricating experience, draft application answers and outreach, track applications and follow-ups, prepare interviews with STAR stories, and analyse rejection patterns. Use for 求职, 岗位匹配, 简历定制, 投递跟踪, 面试准备, 校招/社招筛选. Never auto-apply, auto-submit or send anything without the user's explicit approval. Adapted from career-ops-hq/career-ops (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Productivity
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

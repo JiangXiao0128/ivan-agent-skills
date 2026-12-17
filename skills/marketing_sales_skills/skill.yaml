@@ -1,0 +1,8 @@
+name: marketing_sales_skills
+title: Marketing and Sales Skills (copy, offer, pricing, selling honestly)
+description: Learn and practise marketing and sales - customer research, positioning, copywriting and copy editing, offer design, pricing, sales decks and one-pagers, objection handling, launch sequencing, and honest cold outreach - for selling the user's own products, game/IP pages and freelance services. Use for 营销, 文案, 定价, 报价, 销售话术, 异议处理, 冷邮件, 产品发布, 怎么卖. No spam, no dark patterns, no fake scarcity or invented proof. Adapted from coreyhaines31/marketingskills (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

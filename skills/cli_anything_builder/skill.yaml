@@ -1,0 +1,8 @@
+name: cli_anything_builder
+title: CLI-Anything Builder
+description: Build agent-native CLIs for existing software or codebases - analyse backend and data model first, command groups with probe-before-mutate, JSON plus human output, tests against the real backend; generated or community CLIs are untrusted code and must be reviewed line by line before anything runs. Adapted from HKUDS/CLI-Anything (Apache-2.0); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

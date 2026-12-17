@@ -1,0 +1,8 @@
+name: adhd_action_first
+title: Action First, Then Substance (output shaping)
+description: Shape work replies so the first line carries the answer, decision or next concrete action, multi-step work is numbered with one bounded action per step, state is restated across turns, time estimates are specific, finished work is made visible, errors are matter-of-fact, tangents are parked, and open work ends with one concrete next action - then give the full reasoning, because this user wants substantive depth, not short superficial replies. Brevity applies to throat-clearing, never to thinking; ordinary conversation and warmth are exempt. Adapted from ayghri/i-have-adhd (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
