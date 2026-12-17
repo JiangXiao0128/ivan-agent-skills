@@ -1,0 +1,8 @@
+name: software_factory_language
+title: "Software Factory Language（软件工厂设计语言）"
+description: "Shared language for designing a software factory: task, trigger, run, runner, ticket tracker, ticket source, git host, orchestrator, observability platform; three brakes (automated checks, automated review, human review); filling every service slot and questioning every task. Use when designing or discussing an agent system that turns tickets, PRs, and schedules into merged code. Adapted from mattpocock/skills software-factory, an in-progress upstream (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

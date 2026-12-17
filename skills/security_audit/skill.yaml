@@ -1,0 +1,8 @@
+name: security_audit
+title: Security Audit (guidance / unit review / six-phase / baseline)
+description: Codebase security audit workflow - guidance vs diff-review vs full-audit mode selection, threat-model-first reading, unit review with second check and cross-unit pass, six-phase audit with coverage ledger and independent verification, and the baseline contract (diff reviews do not re-report known defects; a baseline lists unpatched flaws and must never be published). Adapted from cloudflare/security-audit-skill (MIT); upstream scripts not run or vendored; pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Security
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

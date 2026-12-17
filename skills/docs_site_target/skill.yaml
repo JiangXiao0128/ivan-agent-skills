@@ -1,0 +1,8 @@
+name: docs_site_target
+title: "Docs Site Target（文档站目标态：Learn/Guides/Reference）"
+description: "Measure a library documentation site against a target state: quick start per mode, Learn teaching concepts in learning-graph order, task Guides, one Reference entry per public export, one home per fact, checked examples, cross-links, redirects for moved URLs. Use when writing, restructuring, or auditing a docs site, deciding where a piece belongs, or adding checks that keep docs true to code. Adapted from mattpocock/skills perfect-docs, an in-progress upstream (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

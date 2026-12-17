@@ -1,0 +1,8 @@
+name: session_handoff
+title: "Session Handoff（会话交接文档）"
+description: "Compact the current conversation into a handoff document a fresh agent can pick up: dated, state-check warnings, pointers instead of duplicated artefacts, suggested skills, sensitive information redacted. Use when moving work to a new harness, directory, colleague, or forked side task. Adapted from mattpocock/skills handoff (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Productivity
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

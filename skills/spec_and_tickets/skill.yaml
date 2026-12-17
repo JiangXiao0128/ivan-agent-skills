@@ -1,0 +1,8 @@
+name: spec_and_tickets
+title: "Spec & Tickets（对话成规格、规格拆曳光弹票）"
+description: "Turn a settled conversation into a spec (problem, solution, user stories, implementation and testing decisions, out of scope) without re-interviewing, then break it into tracer-bullet vertical-slice tickets each declaring blocking edges; wide refactors sequence as expand-migrate-contract. Use when a plan or discussion is ready to become a spec, or a spec needs splitting into agent-ready tickets. Adapted from mattpocock/skills to-spec and to-tickets (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

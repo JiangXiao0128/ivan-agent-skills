@@ -1,0 +1,8 @@
+name: pr_description
+title: "PR Description（PR 正文：最小可视化+前后证据+单双向门）"
+description: "Write a pull request body: smallest visual that shows the change (pseudocode, call tree, component tree, file tree, sequence diagram, diff sketch), before/after evidence that it works, and a merge-danger call (one-way vs two-way door, blast radius). Use whenever writing or rewriting a PR description. Adapted from mattpocock/skills pr (MIT, itself crediting a show-me style); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

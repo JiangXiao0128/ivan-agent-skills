@@ -1,0 +1,8 @@
+name: engineering_implement
+title: "Engineering Implement（按 spec/ticket 实现，单票与整图两种模式）"
+description: "Implement work from a spec or tickets: single-ticket mode in this context, or whole-spec mode treating tickets as a task graph with a ready frontier, parallel implementer subagents in worktrees, merges onto one integration branch, closing review. Use when asked to implement a ticket, a spec, or a set of blocking-edge tickets. Adapted from mattpocock/skills implement and implement-spec (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: agent_session_retro
+title: "Agent Session Retro（会话复盘：改环境，不改代码）"
+description: "Conduct a retrospective on a coding/agent session and propose improvements to the agent environment: navigation pointers, automated checks, coding standards for the reviewer, steering-file hygiene, tool economy, no-op instructions, information access. Use after a build, especially one that went sideways, or when the same agent mistake keeps recurring. Adapted from mattpocock/skills retro (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

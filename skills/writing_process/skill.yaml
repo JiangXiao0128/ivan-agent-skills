@@ -1,0 +1,8 @@
+name: writing_process
+title: "Writing Process（写作三段：碎片探索→节拍/成形）"
+description: "Writing from raw material in two phases: explore (mine fragments without structure, hunt the leading word) then exploit (assemble beats or shape paragraph by paragraph, grounding every concept before leaning on it). Use when the user wants to write an article, essay, or post from notes, fragments, or a transcript. Adapted from mattpocock/skills writing-fragments, writing-beats and writing-shape, in-progress upstreams (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

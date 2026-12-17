@@ -1,0 +1,8 @@
+name: taste_calibration
+title: Taste Calibration (anti-slop judgement, Humanistic Glass)
+description: Calibrate aesthetic judgement on showcase surfaces - landing, product, game, IP and portfolio pages and their copy - so they stop reading as AI-templated. Subject kind sets the effect budget, show the real thing big and pictured per promise, equal edges and two text lines, cards at two nesting levels never three, 90-95% neutral interface with one accent, reading text in full ink never small grey, one idea and one action per section with varied compositions, and copy specifics over adjectives with rhetorical devices budgeted. Humanistic Glass tokens govern; not for dashboards or tools. Adapted from Leonxlnx/taste-skill (MIT); its scripts, gate hook, asset kit, random dealers and sponsor material are not adopted.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

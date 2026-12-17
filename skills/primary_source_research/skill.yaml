@@ -1,0 +1,8 @@
+name: primary_source_research
+title: "Primary Source Research（一手来源调研，落盘成文）"
+description: "Investigate a question against high-trust primary sources (official docs, source code, specs, first-party APIs) and capture findings as a cited Markdown file, ideally via a background agent while main work continues. Use when a topic needs researching, API or docs facts gathered, or reading legwork delegated. Adapted from mattpocock/skills research (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

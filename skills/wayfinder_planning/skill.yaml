@@ -1,0 +1,8 @@
+name: wayfinder_planning
+title: "Wayfinder Planning（迷雾大工程的决策地图）"
+description: "Plan a huge, foggy effort bigger than one agent session as a shared map of decision tickets: name the destination, chart the frontier, keep not-yet-specified fog separate from out-of-scope, resolve one decision ticket per session until the route is clear, then hand off to spec. Use for greenfield or oversized builds where the way is not yet visible. Adapted from mattpocock/skills wayfinder (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

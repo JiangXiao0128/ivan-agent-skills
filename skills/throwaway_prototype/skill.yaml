@@ -1,0 +1,8 @@
+name: throwaway_prototype
+title: "Throwaway Prototype（一次性原型回答一个设计问题）"
+description: "Build a throwaway prototype to answer one design question: logic/state-model branch (single self-contained HTML demo with free-play and guided scenarios) or UI branch (radically different variants on one route behind a switcher). Use when a state model, logic, or interface shape cannot be settled on paper and needs something runnable. Adapted from mattpocock/skills prototype (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

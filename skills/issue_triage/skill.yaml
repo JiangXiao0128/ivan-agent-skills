@@ -1,0 +1,8 @@
+name: issue_triage
+title: "Issue Triage（外部 issue/PR 分诊状态机与 agent 简报）"
+description: "Triage incoming issues and external PRs through category and state roles (bug/enhancement; needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix): verify claims, check redundancy and prior rejections, grill when needed, write durable agent briefs. Use when external bug reports or feature requests pile up and need evaluating. Adapted from mattpocock/skills triage (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

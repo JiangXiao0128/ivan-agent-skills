@@ -1,0 +1,8 @@
+name: plain_reexplain
+title: "Plain Re-explain（没听懂就重讲：补上下文、说人话）"
+description: "Re-pitch the last message when it did not land: restore missing context, use plain simplified technical language and the project's glossary vocabulary, check what the listener now has. Use when the user says wait, what, I don't follow, or the previous explanation clearly missed. Adapted from mattpocock/skills wait-what (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

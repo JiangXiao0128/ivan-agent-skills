@@ -1,0 +1,8 @@
+name: impeccable_detector
+title: Impeccable Detector Tells and Command Words
+description: Deterministic AI-slop detector idea (static and rendered tells - default fonts, purple gradients, nested cards, eyebrow labels, cramped spacing, missing states) plus eight bounded refinement command words - polish, quieter, distill, typeset, layout, clarify, harden, craft-floor. No overdrive, no DESIGN.md generation, no hooks, no live browser, no npx. Adapted from pbakaus/impeccable (Apache-2.0); Humanistic Glass governs; pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

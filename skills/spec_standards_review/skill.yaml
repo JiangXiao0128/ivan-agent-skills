@@ -1,0 +1,8 @@
+name: spec_standards_review
+title: "Spec & Standards Review（双轴代码审查：规范轴+规格轴）"
+description: "Review changes since a fixed point (commit, branch, tag, merge-base) along two separate axes: Standards (repo documented coding standards plus a code-smell baseline) and Spec (does the diff faithfully implement the originating issue or spec). Use when reviewing a branch, PR, or work in progress, or asked to review since X. Adapted from mattpocock/skills code-review (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

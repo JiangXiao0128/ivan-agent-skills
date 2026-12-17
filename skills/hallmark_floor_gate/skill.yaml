@@ -1,0 +1,8 @@
+name: hallmark_floor_gate
+title: Hallmark Floor Gates and Sloplint Layers
+description: Tiered design gates - Floor (never waivable correctness, accessibility, honesty), Reflex (model defaults, waivable only on the record), Finish (reported, never blocking) - plus sloplint layering (static, render, judged), graded findings, waiver discipline, and before/kept preservation checks on redesigns. No theme catalog, no scripts, no hooks. Adapted from Nutlope/hallmark (MIT); Humanistic Glass governs; pending sync to GitHub ivan-agent-skills, Codex compatible.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

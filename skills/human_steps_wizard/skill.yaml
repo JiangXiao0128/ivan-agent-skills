@@ -1,0 +1,8 @@
+name: human_steps_wizard
+title: "Human Steps Wizard（只能人做的步骤向导，凭据不落盘）"
+description: "Guide a human through steps only they can perform: provisioning, credential or CI-secret setup, unfamiliar third-party dashboards, one-off migrations and cutovers, as a staged checklist or interactive script with confirmation gates. Use when the agent hits a wall only the human can pass. Adapted from mattpocock/skills wizard (MIT) with a strict credential red line; pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

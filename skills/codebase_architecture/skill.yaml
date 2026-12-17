@@ -1,0 +1,8 @@
+name: codebase_architecture
+title: "Codebase Architecture（深模块词汇+深挖机会巡检+TS 深模块原则）"
+description: "Design deep modules and find deepening opportunities: module/interface/depth/seam/adapter/leverage/locality vocabulary, deletion test, design-it-twice alternative interfaces, architecture survey with before/after candidates, and TypeScript deep-module boundary principles (entry points only, no deep imports, no cycles). Use when designing or improving a module interface, deciding where a seam goes, making code testable or agent-navigable, or surveying a codebase for architecture friction. Adapted from mattpocock/skills codebase-design, improve-codebase-architecture and setup-ts-deep-modules principles (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

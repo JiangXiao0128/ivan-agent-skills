@@ -1,0 +1,8 @@
+name: decision_questionnaire
+title: "Decision Questionnaire（向知情者发问卷）"
+description: "Turn a decision the user cannot fully answer into a questionnaire for the person who holds the missing knowledge: grill the send (recipient, what must come back), then write a discovery questionnaire aimed at the gap, most important questions first. Use when the blocker lives in someone else's head. Adapted from mattpocock/skills to-questionnaire (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Productivity
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

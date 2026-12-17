@@ -1,0 +1,8 @@
+name: workflow_loop_spec
+title: "Workflow Loop Spec（把生活循环写成可委托的工作流规格）"
+description: "Specify recurring workflows by grilling: find loops in the user's life worth delegating, define trigger, checkpoint placement (push right), and the decision-ready brief, until an implementer could build it without asking a question. Use when designing a recurring automation, routine, or delegated workflow. Adapted from mattpocock/skills loop-me, an in-progress upstream (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Productivity
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

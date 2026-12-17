@@ -1,0 +1,8 @@
+name: tdd_red_green
+title: "TDD Red-Green（测试先行：接缝、反模式、循环规则）"
+description: "Test-driven development: red-green loop in vertical slices, tests at pre-agreed seams through public interfaces, anti-patterns (implementation-coupled, tautological, mock drift, horizontal slicing), mocking only at system boundaries. Use when building features or fixing bugs test-first, when red-green-refactor is mentioned, or when integration tests are wanted. Adapted from mattpocock/skills tdd (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

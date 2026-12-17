@@ -1,0 +1,8 @@
+name: domain_modeling
+title: "Domain Modeling（领域语言/GLOSSARY/ADR 纪律）"
+description: "Build and sharpen a project's domain model: challenge fuzzy or overloaded terms, maintain GLOSSARY.md as a pure glossary, record hard-to-reverse decisions as ADRs, and leave a documentation paper trail while grilling a plan in a working directory. Use when discussing codebase terminology, writing or editing a glossary or ADR, or when a term keeps meaning two things. Adapted from mattpocock/skills domain-modeling and the documentation half of grill-with-docs (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
