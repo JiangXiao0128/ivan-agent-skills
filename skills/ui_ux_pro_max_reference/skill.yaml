@@ -1,0 +1,8 @@
+name: ui_ux_pro_max_reference
+title: UI/UX Pro Max method as pre-build brief reference
+description: Borrow only the pre-build brief method from nextlevelbuilder/ui-ux-pro-max-skill (MIT) - settle product type, layout pattern, palette/type, components and anti-patterns in writing before building. Its databases and scripts are not vendored; Humanistic Glass governs personal surfaces and 命典 canon governs IP surfaces, conflicts rejected explicitly. Auditing stays with ui_ux_audit, showcase judgement with taste_calibration.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

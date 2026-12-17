@@ -1,0 +1,8 @@
+name: firecrawl_web_markdown
+title: Firecrawl web-to-Markdown with terms and cost discipline
+description: Use Firecrawl (AGPL-3.0 server, MIT SDKs) only as a second tool for public JS-rendered pages that normal fetch mangles - scrape before crawl, explicit limits, robots/terms respected, no login-wall or paywall circumvention, source URL and fetch date kept, metered credits cached. Never send private or logged-in pages to the cloud; self-host is trusted-network only.
+category: Research
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

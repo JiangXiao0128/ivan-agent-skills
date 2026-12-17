@@ -1,0 +1,8 @@
+name: apple_hig_review
+title: Apple HIG convention review checklist
+description: Review iPhone-facing spaces and Linmiu/毕设 UI against Apple platform conventions - purpose/agency, familiar navigation, blocking accessibility floors with measured numbers, light/dark both designed, liquid glass as interaction layer only. Own-wording checklist adapted from dickwu/apple-design-skill (MIT skill; Apple HIG text not vendored, check developer.apple.com directly); Humanistic Glass governs identity.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

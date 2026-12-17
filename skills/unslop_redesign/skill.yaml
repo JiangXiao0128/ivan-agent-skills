@@ -1,0 +1,8 @@
+name: unslop_redesign
+title: Unslop redesign pass for AI-template UI (CC BY 4.0 credit)
+description: Redesign AI-template-looking UI in passes - character brief, list the tells with locations, structure, type/spacing, surface last under Humanistic Glass tokens, before/after screenshot evidence. Adapted in own wording from heydamir/unslop by Damir Sokolovsky (@heydamir), CC BY 4.0, https://github.com/heydamir/unslop; upstream text/examples/scripts not vendored.
+category: Design
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

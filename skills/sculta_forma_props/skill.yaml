@@ -1,0 +1,8 @@
+name: sculta_forma_props
+title: Sculta/Forma hard-surface props to GLB for UE (GPL boundary)
+description: Use Sculta (formerly Forma, wrong-nebula/sculta, GPL-3.0) as an external CLI/MCP tool to generate hard-surface props and architecture pieces for 命典/demo work - declarative pipe script kept as source, strict manifold check, GLB in metres plus preview render verified before UE import into a project copy. Never link its crates/WASM into a shipped product without GPL review; not for characters, sculpting or animation.
+category: GameDev
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
