@@ -1,158 +1,475 @@
-# Personal Aesthetic — Humanistic Glass (P1) with P2补入
+# 个人审美 — P1 Humanistic Glass 为主，P2 补入小元素
 
-## Source and status
+## 来源与主次（先读这一段）
 
-- Built 2026-12-18 from a live grill with the user （小帆）. P1 is the
-  already-grilled Humanistic Glass design direction (Notion《LT Design
-  Decision Log｜Humanistic Glass v0.1》, full text saved locally in the
-  design draft folder; originally scoped to LT, promoted by the user
-  2026-12-18 to his mainstream personal aesthetic). Its starting point is
-  serving software use and design — it is not decoration.
-- P2 is the user's personal aesthetic layer (Notion《长安的审美与欲望地图》
-  plus live confirmations 2026-12-18). P2 does not stand beside P1 as a
-  second system: **P2补入P1** — it fills what P1 does not govern
-  (background, ornament, material character) as small elements.
-- Excluded: 《Ivan Lab｜个人总站》is expired, do not reference. Private
-  preference / ideal-type / body-goal material from the desire map never
-  enters this skill. 砼核 and Y2K have no Notion original wording; both are
-  live confirmations dated 2026-12-18, labelled as such.
-- Grill record (2026-12-18): background AC, baroque ornament described,
-  wine-red accent clarified, materials described, crack motif D (no),
-  red-by-day / blue-by-night, scene intensity B (uniform), Y2K B,
-  configurability A, imagery unimportant, ornament density D (screenshot,
-  user calls stop).
-- Sync: GitHub `ivan-agent-skills` is the source of truth; agent-neutral
-  wording (Codex-compatible).
+- **P1 是主体，占绝大部分篇幅，管交互与承载。** P1 已于 Notion《LT Design Decision Log｜Humanistic Glass v0.1》（2026-12-05）grill 完成，出发点是服务软件使用与设计，不是装饰。2026-12-18 小帆确认：第一份是其主流审美方向，作为个人审美 skill 基调；《Ivan Lab｜个人总站》过期，不再参考。
+- **P2 是补入，不是并列的第二套系统。** P2 来自 Notion《长安的审美与欲望地图》与 2026-12-18 现场 grill，只以小元素补入 P1 不管辖的背景、装饰、材质性格。P2 与 P1 冲突时 P1 赢，P2 元素缩小或删除。
+- 下方 P1 章节**尽可能复用 Notion 原文**（仅去掉 HTML 加粗标签、标题降一级）。原文中的「用户已选择」表示访谈中选中的方向，不等同冻结规格；「当前解释 / 冲突与建议裁决（提案）」需确认后才转正式决策，不静默覆盖历史。
+- 原文范围仅限 LT（Linmiu Terminal）。提升为个人基调后，LT 专属组件（任务中心、Artifact 工作区等）借到普通空间/页面时按场景裁剪，不把每个空间做成 agent 终端；共同原则（玻璃服务交互、衬线服务内容、渐进披露、单强调色、实体内容表面）全局适用。
+- 私密偏好、理想型、身体目标材料不进本 skill。砼核、Y2K 在 Notion 无原词，为 2026-12-18 现场确认，标注来源，不冒充档案。
+- 同步：GitHub `ivan-agent-skills` 为真源。
 
-## The one rule
+## P1 主体 — Humanistic Glass（Notion 原文复用）
 
-Build the P1 skeleton first and make it usable. Then let P2 appear only
-as small elements inside the positions P1 leaves open. If a P2 element
-hurts readability, density, or the single-accent discipline, P1 wins and
-the element shrinks or goes. Do not make it theatrical: this is a working
-aesthetic school, not a costume.
+> 状态：进行中的产品设计访谈。以下记录区分用户已选择的方向、尚未裁决的组合与设计建议；不代表代码已实现，也不构成最终 UI 规格。当前范围仅限 LT（Linmiu Terminal），不自动约束 LC、LM、LA、LE。
 
-## P1 — Humanistic Glass (governs interaction, carries most of it)
+### 产品定位与设计原则
 
-- Visual genes: Claude-style humanistic editorial × Apple optical
-  minimalism. **Glass serves the interaction layer; serif serves the
-  content layer.**
-- Colour: warm porcelain white (Light) / obsidian grey (Dark), follow
-  system by default. One accent at a time (see P2 accent rule below).
-  State is never colour alone — pair with text, icon, or progress.
-- Type, three roles: editorial serif for titles and reading (Charter ×
-  思源宋体 candidates), sans for UI controls and tables, mono for numbers,
-  code, identifiers. Serif does not go into controls.
-- Shape and density: soft medium radii, not a large-radius card wall;
-  balanced density with adaptive density per task; thin warm-grey
-  dividers; near-invisible shadow; optical edges and layered surfaces
-  (background → solid content surface → light border → floating glass).
-  Linear icons normally, solid when selected; no emoji as formal icons.
-- Material boundary (hardest P1 rule): glass is an interaction material,
-  not background decoration. Floating input shell, menus, command
-  palette, drawers, toolbars, temporary overlays only. Main content,
-  long-form reading, code, tables: solid surfaces. No whole-page glass,
-  no whole-page high transparency.
-- Skeleton: icon rail + contextual panel, central reading column, user
-  bubble + AI editorial body, floating capsule input growing vertically
-  with internal scroll, progressive disclosure (capability existing ≠
-  default expanded), artifact preview → split → full workspace, library
-  list/grid/graph switchable. Space behaviour predictable, reversible,
-  memorable; adaptation never seizes control.
-- Motion: fluid transitions, elastic physics for spatial actions,
-  situational intensity, reduced-motion supported, state never carried
-  by motion alone.
-- Forbidden: black-purple gradients, glow, large-radius card walls,
-  whole-page glass, generic SaaS styling, colourful tag walls.
+- LT 是 Linmiu Ecosystem 的统一交互终端，以 AI 对话为默认入口，并逐步承载社交、Agent、工具和独立产品入口。
+- 视觉方向：Claude 的人文编辑式 × Apple 的光学极简。
+- 已确认的原则：玻璃主要服务交互层；衬线字体主要服务内容层。
+- 当前探索主题：Humanistic Glass。
+- 本轮只设计 LT。其他产品日后可以借鉴已验证的共同原则，但不直接套用 LT 页面。
 
-## P2 — personal aesthetic补入 (small elements only)
+### Round 01｜视觉基因与产品骨架
 
-Unified grammar: 暗色里保留颜色，华丽里保留克制，历史感里允许人工与未来感进入。
-Working mechanisms: 受控繁复 (ornament restrained by structure), 可见权限
-(second layer appears on approach/hover/selection), 动态显影 (surface
-changes with angle and light, fine and continuous, never cheap plastic
-or dead-white glare), 结构先于装饰， and 喜欢有接口的复杂 — complexity is
-welcome when it has hierarchy, order, and operable structure.
+#### 用户已选择
 
-Grill decisions, apply exactly:
+- 视觉基因：Claude 人文编辑式；Apple 光学极简。
+- 界面骨架：Claude 式双栏；沉浸式无边界。
+- 启动首页：直接进入新对话。
 
-1. **砼核 background**: 冰冷生硬的巨大空间 — cold, hard, vast space.
-   Rendered as large whitespace with cold-grey texture, **dark mode
-   only**. Light mode keeps the warm porcelain solid base; no concrete
-   texture behind reading text in either mode.
-2. **Baroque ornament**: gold/silver ornament at page corners, on
-   interaction-layer borders, and as background 暗纹 (grey pattern on
-   white ground, black pattern on grey ground, same-colour different
-   texture). Serif titles and dividers also take baroque styling.
-   Ornament lives at edges and details, never piled over the whole
-   surface.
-3. **Accent colour**: wine red is the accent — a standing single accent
-   like the brown accent in a chat UI, not a hidden reveal. **Red is
-   the daytime (Light) accent; Klein blue is the night (Dark) accent.**
-   One accent per mode; the other colour does not join in the same mode.
-   Candidate values from the desire-map palette, to be contrast-checked
-   before freezing: burgundy family #651F2B / #781926 / #80001E,
-   Klein blue #002FA7 (dark-mode use will usually need a lifted
-   variant for contrast — verify, do not assume).
-4. **Materials**: liquid glass is the favourite — Apple-style real
-   refraction on floating interaction chrome, comfortable and optical,
-   within the P1 glass boundary. Velvet （丝绒） is a background board
-   treatment: light-absorbing, low-reflectance solid surface with slow
-   flowing sheen, behind content, not on controls. Liquid metal and
-   iridescent Printstream-style 印花集 surfaces belong on specific
-   panels only, e.g. the taskbar/toolbar strip — angle-shifting
-   silver-grey with pink/blue/green hints, small area, never a page
-   background.
-5. **Crack motif: not used.** Do not add 裂痕 / battle-damage / broken-
-   perfection elements to interfaces. (Decision D, 2026-12-18.)
-6. **Scene intensity: uniform medium.** Aesthetics is a school （流派）,
-   not diluted per scene. Daily tools, Linmiu, public pages, and IP
-   pages all carry the same medium P2 presence; do not strip P2 from
-   tools or inflate it on showcase pages. IP canon still governs IP
-   imagery itself.
-7. **Y2K**: 古早前卫质感 plus millennium low-poly game texture
-   (Final Fantasy / Dead or Alive era). Small elements: low-poly
-   rendering accents, early-3D chrome/silver transparency hints,
-   limited-technology造型. Not a full retro skin.
-8. **Configurable, restrained by default**: expose adjustable
-   parameters (accent, density, glass intensity, P2 ornament on/off or
-   strength) so the user can make it his own; defaults stay restrained,
-   capability existing ≠ default expanded. Settings must not grow into
-   a console.
-9. **Imagery selection: not important.** Do not spend grill or build
-   budget on image-style rules; pick sane editorial images and move on.
-10. **Ornament density ceiling: by screenshot.** There is no fixed
-    numeric budget. Build, screenshot at real widths in both modes,
-    show the user; he calls stop. Until he does, err on the side of
-    less ornament, and when information density already hurts, cut P2
-    before cutting function.
+#### 当前解释（设计建议，尚未最终验收）
 
-## Workflow
+- 标准模式以导航侧栏 + 对话主区为主。
+- 沉浸模式作为同一页面的显示状态，不建立另一套导航和内容逻辑。
+- 默认不以仪表盘作为启动首页。
 
-1. Read this skill plus the project's DESIGN.md (see
-   `humanistic_glass_design_md` for tokens) before building or restyling
-   any personal surface: spaces, Linmiu, graduation project, public
-   pages, IP pages.
-2. P1 first: skeleton, components, states, density, contrast. Verify
-   usable before ornament.
-3. P2补入： dark-mode cold-grey vast background, baroque corners/borders/
-   暗纹/serif titles and dividers, red Light accent / blue Dark accent,
-   liquid-glass floating chrome, velvet background board where a board
-   is needed, liquid-metal/iridescent only on specific panels, Y2K
-   low-poly accents sparingly. No crack motif.
-4. Screenshot 360/768/1280 × Light/Dark, actually look at them, check:
-   readability, single accent per mode, glass only floating, ornament
-   at edges not over content, no black-purple gradient/glow/card wall.
-5. Show screenshots for the density call; adjust ornament up or down on
-   the user's word and record the settled level in the project DESIGN.md.
+### Round 02｜色彩、字体与材质
 
-## Relations and governance
+#### 用户已选择
 
-- `humanistic_glass_design_md` holds tokens; this skill holds personal
-  preference and adjudication. `liquid_glass_ui` and `shader_gradient_bg`
-  implement materials; `taste_calibration`, `unslop_redesign`,
-  `apple_hig_review`, `ui_ux_audit` review. On conflict, P1 here beats
-  generic aesthetic advice; project canon （命典） beats P2 references.
-- New preferences are added with source and date (Notion / live
-  confirmation / inference kept separate). Conflicts keep history; never
-  silently overwrite a grill decision — re-grill it.
+- 基础色域：暖瓷白（Light）；曜石灰（Dark）。
+- 默认外观：跟随系统。
+- 强调色候选：勃艮第酒红、墨绿、克莱因蓝、历史感暗金、暮鸢紫。
+- 正文衬线字体方向：Charter × 思源宋体。
+- 玻璃材质：透明光学玻璃、自适应玻璃。
+- 默认强调色：未决定。
+
+#### 当前解释（设计建议，尚未最终验收）
+
+- 五种强调色是候选主题，不应同时争夺主视觉；同一时刻只启用一个主要 Accent。
+- 导航、按钮、状态、代码等 UI 元素继续使用清晰的无衬线/等宽字体；衬线用于 AI 正文、长文与阅读内容。
+- 自适应玻璃作为通用策略；高透明光学玻璃用于少数浮层或重点交互，不应大面积覆盖内容。
+- 深浅主题需分别检查对比度、透明度和玻璃背景干扰。
+
+### Round 03｜AI 对话体验
+
+#### 用户已选择
+
+- 内容区宽度：平衡宽度。
+- 用户消息：经典气泡、混合式均被选择；补充要求可参考 iOS Muse。
+- AI 回复：结构化章节、混合自适应均被选择；优先方向为混合自适应。
+- 输入框：悬浮胶囊；补充要求参考 ChatGPT iOS 聊天输入框。
+- Agent / 工具执行状态：简洁状态提示、可展开时间线、任务卡片与授权均被选择。
+- 记忆引用与信息来源：正文内嵌引用、文末来源列表、点击展开来源、完整溯源卡片均被选择。
+- Artifacts：对话内嵌、右侧并行工作区均被选择；优先方向为右侧并行工作区。
+
+#### 当前解释（设计建议，尚未最终验收）
+
+- 消息样式采用混合规则：用户消息使用清晰但轻量的气泡；AI 简短交流可使用轻量气泡，长回答使用无外框编辑式正文；操作结果使用任务卡或结果卡。
+- AI 正文采用自适应结构：普通聊天自然排版，复杂内容使用章节结构；代码、表格、长文档采用专用容器。
+- 输入框保持悬浮胶囊的视觉语言，但多行输入、附件、工具和模型选择需支持渐进展开，不能被单行胶囊限制。
+- 执行状态默认简洁；用户可展开执行时间线；涉及外部副作用或敏感操作时显示明确授权卡和执行回执。展示可核验的工具/任务执行记录，不展示隐藏的内部推理链。
+- 来源信息采用渐进披露：正文标记 + 文末来源入口；点击后查看完整溯源信息。四种展示方式不应同时常驻。
+- Artifact 可在对话内显示轻量预览，进入编辑时在右侧打开工作区；成果保存和跨会话引用的行为仍待设计。
+
+### Round 04｜全局导航与工作空间
+
+#### 用户已选择
+
+- 首发平台：Desktop First（桌面端优先）。
+- 全局导航：Claude 式单侧栏、双层侧栏均被选择。
+- 侧栏内容：对话优先、用户自由配置。
+- 对话历史：时间线列表、收藏 + 最近 + 归档、主对话 + Side Chats。
+- 顶部标题栏：模型选择器、上下文状态、情境式工具栏。
+- 沉浸模式：手动切换、自动收起。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 单侧栏 × 双层侧栏：建议默认使用 Claude 式单侧栏；在切换模块或展开专业导航时，按需出现第二层目录。双层侧栏不应永久占据主内容宽度。
+2. 对话优先 × 自由配置：默认显示新建对话、搜索、收藏/固定、最近会话；用户可固定、隐藏、排序可用模块和入口。
+3. 时间线 × 生命周期分组 × Side Chats：三者可以共存，但职责不同。时间线负责时间排序；收藏/最近/归档负责会话生命周期；Side Chats 负责主话题下的分支。分支需明确上下文继承范围、独立性和回链关系，不能默认复制整个主对话或无条件共享记忆。
+4. 模型选择器 × 上下文状态 × 情境式工具栏：建议模型与关键上下文状态以紧凑形式可见；情境操作只在相关任务、选择或工作状态出现，避免标题栏变成控制台。
+5. 手动切换 × 自动收起：建议手动切换是明确、可预测的主控制；自动收起作为可选辅助行为，尊重用户设置，不应在输入或阅读时突然改变布局。
+6. 桌面优先：首版以桌面交互为主。当前尚未承诺移动端首发或移动端完整设计；后续可评估响应式和独立 iOS 体验。
+
+### Round 05｜Composer & Controls
+
+#### 用户已选择
+
+- 输入框空间形态：21A 悬浮胶囊。
+- 工具栏组织：22A 加号菜单 + 22B 独立图标栏。
+- 附件入口：23A 传统文件选择器 + 23B 拖拽/粘贴，二者为同级入口；23D 独立附件托盘作为文件进入后的统一管理层。
+- 模型切换：24C 双入口；用户补充要求 API / Provider 与 Model 的当前使用信息可见，并能在输入框内切换。
+- Agent / 工具调用：25A 手动工具选择器 + 25D 智能建议。
+- 语音：26A 点击麦克风 + 26B 按住说话 + 26D 悬浮语音控件。
+- 发送行为：27A Enter 发送。
+
+#### 用户补充的明确交互约束
+
+1. 输入框参考 ChatGPT iOS：随输入内容纵向增高，不增加宽度；达到限定高度后，输入内容区域内部滚动，外部输入框不再继续增长。
+2. 输入框默认保持轻量；通过点击附件、工具等按钮按需展开相应功能，不让所有工具常驻占据空间。
+3. API / Provider 与模型的显示及切换参考 Codex、Claude 一类产品：对话顶部显示当前会话使用的 API / Provider 与模型；每条助手回复末尾显示该次实际使用的 API / Provider 与模型；输入框内提供下一条消息的模型切换入口。
+4. 附件入口 23A 与 23B 是平级入口。无论通过文件选择器，还是拖拽/粘贴进入，均汇入 23D 附件托盘进行统一管理。23D 不是与 23A/23B 并列的第三种文件进入方式。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 悬浮胶囊 × 多行输入：固定宽度，按内容纵向自适应；达到最大高度后仅文本编辑区滚动。工具栏和发送区域保持稳定，避免输入框无限挤压对话历史。
+2. 加号菜单 × 独立图标栏：高频、低认知成本操作显示为独立图标；低频或扩展操作放入加号菜单。避免两个入口重复列出同一功能。
+3. 附件双入口 × 附件托盘：文件选择与拖拽/粘贴同级，成功接收后进入统一托盘；托盘负责预览、移除、上传进度、失败重试及格式/大小错误提示。上传失败或不支持的文件不得静默消失。
+4. API / Provider × Model 双入口：将“当前对话路由”和“下一条消息选择”区分。对话顶部显示当前会话路由摘要；每条助手回复末尾记录该次真实 Provider/API 与 Model，作为不可被后续切换覆盖的执行回执；输入框选择器决定下一条消息的目标模型。若 Provider 与 Model 是分层选择，应避免把 Provider 名称误当模型名。此处是对用户描述的 UI 语义化解释，具体布局仍待视觉确认。
+5. 工具选择器 × 智能建议：用户始终可以手动选择；系统可以根据任务推荐工具或 Agent，但推荐本身不触发执行。执行涉及外部副作用、敏感数据或权限提升时，仍按权限机制请求明确授权。
+6. 点击录音 × 按住说话 × 悬浮控件：建议点击麦克风进入/退出录音，按住说话作为可选快捷手势或键盘操作；悬浮控件只在录音期间提供状态、波形、停止/取消等控制。需防止录音状态不清晰及浮层遮挡输入。
+7. Enter 发送：默认 Enter 发送、Shift + Enter 换行。需要防止 IME 中文输入法组合输入期间误发送；应以输入法 composition 状态为准，不能在候选词确认时提交消息。
+
+### Round 06｜Agent Execution, Permissions & Task Center
+
+#### 用户已选择
+
+- Agent 执行空间：28A 对话内嵌 + 28C 独立任务中心。
+- 执行过程展示：29A 简洁状态、29B 可展开时间线、29C 实时事件流、29D 阶段式进度全部支持。
+- 权限与授权：30A 逐操作确认、30B 任务级授权、30C 风险分级授权、30D 工具级权限配置全部支持。
+- 长任务运行：31A 后台继续运行、31B 全局任务队列、31C 桌面通知、31D 暂停与恢复全部支持。
+- 多 Agent 协作：32A 用户手动指定、32B 主 Agent 调度、32C 建议后确认、32D 可见团队工作区全部支持。
+- 失败恢复：33A 自动重试、33B 确认后重试、33C 检查点恢复、33D 回滚与补偿全部支持。
+- 执行历史：34A 对话内历史、34B 全局执行历史、34C 项目分组、34D 完整执行回执全部支持。
+
+#### 用户补充的核心原则
+
+29–34 全选的原因不是要求所有模式同时默认展示或无条件启用，而是希望系统提供这些能力，并支持用户自定义选择展示多少、如何管理和何时介入。应将“能力可用性”与“默认呈现/自动化策略”分开设计，允许全局偏好与任务级覆盖。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 对话内嵌 × 独立任务中心：同一任务使用统一任务标识和状态源。对话内嵌负责即时反馈和结果摘要；任务中心负责跨会话的运行队列、管理、检索与恢复。任务不能依赖原对话窗口保持打开。
+2. 29 全部展示模式：能力层全部提供；默认可从简洁状态开始，用户可展开时间线、实时事件流或阶段进度。支持全局偏好与单任务临时切换。实时事件流只展示可核验的执行事件、工具调用和运行日志，不展示隐藏的内部推理链。
+3. 30 四层权限体系：建议工具级权限配置定义长期上限和禁用规则；任务级授权定义本次任务的范围；风险分级评估决定需要何种门槛；逐操作确认用于需要显式批准的具体动作。任何临时任务授权不得覆盖永久禁用、撤销或更高优先级的安全限制。授权需支持范围、有效期、撤销和审计。
+4. 31 长任务生命周期：后台运行、全局队列、桌面通知、暂停/恢复是相互补充的能力。需明确运行中、等待授权、暂停、完成、失败、取消等状态；通知应可配置并能回到任务上下文。关闭窗口不等于取消任务。
+5. 32 多 Agent 协作模式：支持手动指定、主 Agent 调度、建议后确认和可见团队工作区；它们应作为可选的编排模式或策略，而不是同时强制发生。用户需要知道谁负责、分配了什么、交付物是什么，以及何时需要人工介入。
+6. 33 失败恢复策略：自动重试仅用于可重试的暂时性故障，并需有次数/时间上限及幂等性保护；不确定或有副作用的操作应先确认。检查点用于安全续跑；回滚与补偿需区分：回滚并非对所有外部操作都可用，无法逆转的副作用必须如实报告并提供补偿方案，不得承诺万能撤销。
+7. 34 执行历史多视图：对话历史、全局历史、项目分组和完整执行回执建议建立在同一份规范化执行记录上，通过不同视图访问，避免重复存储和记录不一致。回执记录真实执行的模型/Provider、工具、时间、授权、结果、错误及副作用；敏感信息按权限和保留策略处理。
+8. 可配置原则：用户可设置默认详细程度、通知偏好、Agent 编排方式及授权策略；具体任务可覆盖默认值，但不得越过安全边界。提供清晰的预设与高级自定义，避免设置页本身变成复杂控制台。
+
+### Round 07｜Artifacts, Workspace & Deliverables
+
+#### 用户已选择
+
+- Artifact 打开方式：35A 对话内嵌、35C 独立工作空间、35D 自适应混合全部选择。
+- 工作区布局：36B 可调节分栏 + 36C 悬浮抽屉。
+- 多 Artifact 组织：37B 多标签页 + 37C 目录与编辑器。
+- 编辑方式：38B 独立编辑器、38C 源代码 + 预览、38D 专业应用编辑器。
+- 版本管理：39A 自动快照、39B 版本时间线、39C 分支与 Fork、39D 命名检查点全部选择。
+- 保存、导出与分享：40A 自动保存、40B 显式保存、40C 多格式导出、40D 分享与协作全部选择。
+- Library 与跨会话复用：41A 项目文件夹、41B 全局资源库、41C 标签与元数据、41D 跨会话引用全部选择。
+- 补充意见：无。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 35A 对话内嵌 × 35C 独立工作空间 × 35D 自适应混合：建议采用渐进式三层体验：对话内嵌用于默认预览和轻量查看；需要编辑或复杂操作时进入工作区；深度工作可扩展为完整独立工作空间。仍待确认 35A 是否意味着轻量成果始终留在对话中，还是仅指默认预览位置。
+2. 36B 可调节分栏 × 36C 悬浮抽屉：作为同一工作区的两种布局模式。分栏适合长期并行编辑和对照，支持拖动调整比例；抽屉适合快速查看和短操作。建议记住用户上次的布局偏好，同时允许按任务切换。
+3. 37B 多标签页 × 37C 目录 + 编辑器：建议采用 IDE 式工作区：资源树负责文件组织，标签页负责当前打开的工作视图，编辑器负责内容。关闭标签不删除资源；关闭工作区前需处理未保存修改。
+4. 38B 独立编辑器 × 38C 源码/预览 × 38D 专业编辑器：建议按 Artifact 类型分派编辑器。独立编辑器是进入编辑状态的总体模式；支持源码渲染的内容可提供源码/预览分屏；表格、代码、文档等按类型调用专业编辑能力。并非每种 Artifact 都强制显示源码和预览双栏。
+5. 39 四种版本能力：自动快照提供安全网；版本时间线用于浏览与比较；分支/Fork 用于探索不同方向；命名检查点用于标记人工确认的里程碑。需明确分支与快照的差别、版本来源（AI/用户/系统）、恢复目标，以及合并或替换主版本时的冲突处理。
+6. 40 自动保存 × 显式保存：建议区分工作草稿保存与正式版本/里程碑确认。自动保存保障编辑过程不丢失；显式保存用于创建命名版本、确认交付状态或将成果标记为正式版本。保存不等于发布；导出是格式转换/下载，分享是访问授权和协作，两者独立。
+7. 41 项目文件夹 × 全局资源库 × 标签元数据 × 跨会话引用：建议以项目文件夹作为主要人工组织方式，以全局资源库提供跨项目检索，以标签/元数据提供多维过滤，以引用关系连接其他会话。跨会话引用优先指向具有稳定 ID 和版本标识的原始 Artifact，而不是无条件复制文件；引用时保留来源、版本和权限边界。
+8. 整体原则：Artifact、Workspace、Library 分别代表成果对象、工作过程/编辑空间、长期资产索引。三者关联但不混为同一实体。对话是生成和讨论入口，不应成为所有成果唯一的存储位置。
+
+#### 当前设计目标
+
+- 明确对话内 Artifact 预览与右侧并行工作区之间的关系。
+- 明确工作区的布局、多个成果的组织方式及编辑模式。
+- 明确版本历史、自动保存、显式保存、导出与分享的责任边界。
+- 明确项目资源库、文件组织和跨会话引用方式。
+
+### Round 08｜Design System & Visual Language
+
+#### 用户已选择（2026-12-05）
+
+- 色彩系统架构：42A 全局单强调色 + 42D 用户自定义主题。
+- 强调色候选：43A 勃艮第酒红、43D 历史感暗金、43E 暮鸢紫。
+- 字体层级：44A 内容衬线、UI 无衬线。
+- 图标语言：45C 定制图标体系 + 45D 线性与实心混合。
+- 圆角与几何：46B 柔和中圆角。
+- 空间与信息密度：47B 平衡密度 + 47D 自适应密度。
+- 玻璃材质：48C 自适应玻璃 + 48D 玻璃只用于浮层。
+- 阴影、边框与层次：49C 光学边缘 + 49D 组合式层次。
+- 动效：50B 流畅过渡、50C 弹性物理动效、50D 情境自适应。
+- 状态反馈：51A 颜色主导、51C 细节微反馈、51D 完整状态体系。
+- 补充意见：无。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 42A 全局单强调色 × 42D 用户自定义主题：建议采用单一全局 Accent 的主题机制。用户可在预设主题或受约束的自定义主题间选择，但同一时刻全局只启用一个主强调色。色彩 Token 分为 Base（基础中性色）、Accent（品牌强调色）和 Semantic（成功、警告、错误、信息）。自定义需经过对比度与可读性校验，不允许任意颜色破坏状态语义。
+2. 43A 酒红 × 43D 暗金 × 43E 暮鸢紫：三者作为主题候选而非同时启用的三个主色。设计提案：勃艮第酒红作为默认品牌主题候选；暗金用于少量辅助强调、精选状态或细节；暮鸢紫作为替代主题。具体默认色及色值仍待真实页面对比和无障碍验证。既有色值仅为候选样本，不是冻结 Token。
+3. 44A 内容衬线 × UI 无衬线：建立 Editorial Serif、Interface Sans、Technical Mono 三种字体角色。Charter 与思源宋体作为衬线组合候选，需测试中西文混排、字重、字面高度、行高和回退字体；控件、导航、状态、表格以无衬线为主；代码、日志和标识符使用等宽字体。
+4. 45C 定制图标 × 45D 线性/实心混合：建立 Linmiu 图标规范，包括网格、尺寸、笔画、视觉重心、圆角和状态映射。普通状态优先线性图标，选中/激活状态可使用实心图标。高识别度品牌模块可使用定制图标，常规通用操作可复用成熟图标。避免不同模块各自绘制导致风格漂移。
+5. 46B 柔和中圆角：以 12–16px 作为主要卡片和输入组件的初始参考区间，再建立小控件、按钮、输入框、卡片、浮层和胶囊的分级圆角 Token。具体数值需在真实界面和不同密度下验证，不将同一圆角强加给所有组件。
+6. 47B 平衡密度 × 47D 自适应密度：平衡密度作为默认基准；聊天、Agent 执行、代码编辑、Library、设置等按内容任务采用明确的密度规则。自适应不得导致布局无规律变化，并应允许用户设置偏好或锁定密度。
+7. 48C 自适应玻璃 × 48D 玻璃只用于浮层：确立原则“玻璃是交互材质，不是背景装饰”。玻璃主要用于悬浮输入框、弹出菜单、Command Palette、浮动工具栏、临时抽屉和少量状态浮层；主体聊天背景、长文阅读、代码编辑、数据表格和主要内容卡片使用稳定实体表面。玻璃透明度、模糊和边缘效果应适配背景与 Light/Dark 主题，优先保证内容可读。
+8. 49C 光学边缘 × 49D 组合式层次：建议以页面背景、实体内容表面、轻边框/柔和投影、浮层玻璃/光学边缘、临时高优先级交互层构成层级系统。边缘高光用于识别边界而非装饰；Dark Mode 中避免过度金属感和普遍发光。
+9. 50B 流畅过渡 × 50C 弹性物理 × 50D 情境自适应：流畅过渡作为基础；弹性物理用于拖拽、展开、收起等具有空间感的动作；情境规则决定动效是否出现及其强度。支持减少动态效果设置；状态反馈不能只依赖动效。
+10. 51A 颜色主导 × 51C 微反馈 × 51D 完整状态体系：三者分别属于视觉编码、交互反馈和系统完整性，可共存。颜色用于快速识别，文字/图标解释状态，微动效表达变化，进度条/时间线表达持续过程。成功、警告、错误不能只靠颜色区分，需兼顾可访问性。
+11. 总体视觉原则（提案）：Humanistic Glass / Quietly expressive。内容优先于装饰；玻璃服务交互；衬线服务阅读；中性色建立秩序；单一强调色建立品牌识别；动效表达空间与状态而非炫技。复杂能力可以存在，但默认界面只呈现当前任务需要的信息。
+
+#### 当前设计目标
+
+- 将候选色彩转化为 Light/Dark 两套可访问的语义 Token。
+- 确定默认 Accent 主题与其他候选主题的完整色板。
+- 验证 Charter × 思源宋体的中西文混排与正文阅读表现。
+- 建立定制图标网格、笔画和状态规范。
+- 确定圆角、间距、密度、边框、阴影和光学边缘 Token。
+- 规定玻璃组件的使用边界、透明度、模糊和对比度。
+- 建立动效时长、缓动、弹性和减少动态效果规范。
+- 建立颜色、图标、文字和动效共同组成的状态反馈体系。
+
+### Round 09｜Core Components & Screen Composition
+
+#### 用户已选择（2026-12-05）
+
+- 全局导航：52B 双层侧栏 + 52C 图标轨道与上下文面板。
+- 顶部标题栏：53A 极简标题 + 模型。
+- 消息表现：54B 用户消息气泡 + AI 编辑式正文。
+- 输入框：55B 实体悬浮输入框 + 55C 玻璃外壳与实体控件。
+- Agent 执行卡：56A 简洁状态、56B 阶段进度卡、56C 可展开时间线、56D 团队工作区全部选择。
+- 来源引用：57A 正文内嵌引用 + 57B 文末来源列表。
+- 工作区构图：58A 对话与编辑分栏、58B IDE 工作台、58D 浮动抽屉。
+- Library：59A 列表、59B 卡片网格、59C 目录与详情。
+- 新对话首页：60B 编辑式欢迎页 + 60D 新对话与轻量项目入口。
+- 补充意见：无。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 52B 双层侧栏 × 52C 图标轨道与上下文面板：建议融合为两个导航层，而非三个：第一层是窄图标轨道，负责全局模块切换；第二层是随当前模块变化的上下文面板，负责会话历史、项目目录、收藏和快捷入口；其余空间属于内容工作区。避免同时出现独立图标轨道、双侧栏和第三个目录栏。LT 首先呈现 Terminal 自身的功能导航；LC、LM、LA 等独立产品不应被误做成 LT 的普通子页面，可通过应用切换或集成入口访问，以保持产品边界。
+2. 53A 极简标题 + 模型：建议将其作为默认标题栏密度。显示会话标题和紧凑的 Provider/Model 入口；上下文状态、Token 指标和情境工具只在相关时显示或点击展开。此项是对 Round 04 顶栏选择（模型、上下文、情境工具）的默认呈现收敛，不撤销其能力。继续遵循既有约束：顶部可见当前会话路由概览，每条助手回复末尾记录该次实际使用的 Provider/API 与 Model，输入框内可选择下一条消息的目标模型。
+3. 54B 用户气泡 + AI 编辑式正文：用户普通文本采用轻量气泡，AI 普通回答采用无外框编辑式排版。图片/附件采用媒体卡片；AI 长文使用章节、列表、表格和代码等语义化排版；工具执行使用任务状态组件；Artifact 使用内嵌预览或工作区。避免把 AI 的长文、代码和表格强行装进统一气泡。
+4. 55B 实体悬浮输入框 × 55C 玻璃外壳与实体控件：建议实体输入区域作为稳定交互核心，外部悬浮表面使用克制的自适应玻璃、轻边缘和适量模糊；按钮保持明确、稳定的点击区域。避免双重边框或两层厚重容器。继续遵循 Round 05 的固定宽度、纵向增高、达到最大高度后内部滚动、工具按需展开等行为约束。玻璃不得牺牲输入文字、附件名称和控件对比度。
+5. 56A 简洁状态 × 56B 阶段进度 × 56C 时间线 × 56D 团队工作区：将其视为同一任务的不同展示层级/模式，而不是同时常驻。默认只显示简洁状态；用户可展开阶段进度和可核验事件时间线；多 Agent 任务才呈现团队工作区。应与 Round 06 的能力可配置原则一致：能力可用不代表默认全部展开；详细程度可按全局偏好和单任务设置调整。
+6. 57A 正文内嵌引用 × 57B 文末来源列表：建议作为默认来源表达：正文中的关键事实就近标记来源，回答末尾汇总来源列表。Round 03 已选的点击展开来源和完整溯源卡仍可作为进一步查看的详情层，不应视为本轮撤销。来源详情需能展示出处、时间、版本和可验证的定位信息；与工作区同时打开时需明确来源抽屉的空间优先级。
+7. 58A 对话 + 编辑分栏 × 58B IDE 工作台 × 58D 浮动抽屉：三者是工作区的不同空间模式。建议普通协作编辑采用可调节分栏；复杂代码/多文件/多 Artifact 工作进入 IDE 式工作台；临时查看、轻量操作采用浮动抽屉。不要将三种布局同时叠加。58C 沉浸式画布未被本轮选中，因此暂不作为默认优先模式；Round 07 已选择独立工作空间能力，仍保留进入完整工作空间的需求，具体是主窗口视图还是独立窗口待后续确认。
+8. 59A 列表 × 59B 网格 × 59C 目录与详情：建议作为 Library 的三种可切换视图，而非三块同时并列的内容区。列表适合高密度检索与排序；网格适合视觉资产和概览；目录 + 详情适合项目文件夹与资源预览。可记住用户最近使用的视图，并允许按资源类型提供合理默认。59D 搜索优先未被选择为主视图，但全局搜索仍应作为 Library 的基础能力，不应因此移除。
+9. 60B 编辑式欢迎页 × 60D 新对话 + 轻量项目入口：建议以编辑式欢迎语和输入框作为视觉中心，近期项目/收藏作为次级入口。保留直接新建对话的快捷路径；项目入口不应发展成仪表盘、指标面板或大型推荐卡片墙。欢迎文案保持克制、可快速消失或被输入状态替代。
+10. 总体原则（提案）：组件应按任务语义组合，不能为了展示全部能力而同时展示所有容器。默认界面轻量、可读、低干扰；复杂能力通过渐进披露进入。导航、消息、输入框、Agent、来源、Artifact 和 Library 应共享同一套圆角、间距、字体、边缘和状态 Token。
+
+#### 当前设计目标
+
+- 验证图标轨道 + 上下文面板的宽度、展开/收起和切换行为。
+- 明确极简标题栏中的 Provider/Model、上下文状态和情境操作的默认可见范围。
+- 定义用户气泡、AI 编辑式正文、任务卡和 Artifact 预览之间的排版边界。
+- 确定实体输入核心与玻璃外壳的材质、层次及输入状态。
+- 定义 Agent 状态卡从简洁状态到时间线、团队工作区的渐进展开规则。
+- 明确正文引用、文末来源列表、来源详情和来源抽屉的关系。
+- 定义分栏、IDE 工作台和浮动抽屉的进入条件及互相切换方式。
+- 定义 Library 列表、网格、目录详情视图的切换、记忆与资源类型默认规则。
+- 明确欢迎页与轻量项目入口的视觉权重，避免首页演变为仪表盘。
+
+### 当前待决定事项
+
+### Round 10｜Spatial Behavior & Interaction Grammar
+
+#### 用户已选择（2026-12-05）
+
+- 侧栏宽度与状态：61B 可调节上下文栏 + 61C 自动收起。
+- 上下文侧栏展开：62A 推开内容 + 62C 情境自动出现。
+- 对话内容宽度：63B 自适应最大宽度 + 63C 用户拖动调节 + 63D 任务自适应。
+- 对话滚动：64A 接近底部才自动跟随 + 64C 暂停跟随并提示新消息 + 64D 记忆各会话滚动位置。
+- 输入框锚定：65B 窗口底部悬浮。
+- 工作区切换：66A 同窗口分栏 + 66B 右侧覆盖抽屉 + 66C 主窗口完整工作区。
+- Artifact 标签管理：67A 顶部标签页 + 67B 目录与标签页。
+- Command Palette：68B 统一全局搜索 + 68C 搜索/命令/最近操作 + 68D 自然语言操作栏。
+- 多显示器适配：69B 自适应窗口尺寸 + 69C 自定义布局预设 + 69D 记忆不同显示器布局。
+- 补充意见：无。
+
+#### 冲突与建议裁决（提案，尚待用户确认）
+
+1. 61B 可调节上下文栏 × 61C 自动收起：建议图标轨道保持稳定；上下文栏支持拖动调整宽度、固定/取消固定及按模块记忆宽度。自动收起应受交互状态保护：正在输入、拖动、选择或执行关键操作时不应突然收起。自动收起与手动固定的优先级、快捷键和恢复方式仍需细化。
+2. 62A 推开内容 × 62C 情境自动出现：模块切换或明确导航动作可以触发对应上下文栏展开，主内容区同步让出空间；普通鼠标移动、悬停或阅读不应意外触发。应设置内容区最小宽度，在窗口空间不足时优先收起次级导航或切换紧凑模式，而不是无限压缩内容。情境自动出现的触发条件、动画时长和用户禁用选项待定。
+3. 63B 自适应最大宽度 × 63C 用户拖动 × 63D 任务自适应：建议按优先级组合：用户明确拖动的宽度 > 任务类型默认宽度 > 自适应最大宽度规则。普通对话采用舒适阅读宽度，研究/长文可适当放宽，代码和表格提供更宽空间，Artifact 对照采用可调节分栏。需明确用户宽度偏好按会话、模块、任务类型还是工作区保存；手动调整后不应被自动任务适配频繁覆盖。
+4. 64A 接近底部自动跟随 × 64C 暂停跟随并提示 × 64D 会话位置记忆：建议形成统一滚动状态机。接近底部时自动跟随；用户向上阅读后暂停跟随；新内容到达时显示新消息提示/返回最新入口；用户主动返回底部后恢复跟随；切换会话时恢复该会话上次阅读位置。流式生成不得强迫用户跳回底部；用户主动发送消息时可采用单独的定位规则，避免与历史阅读冲突。
+5. 65B 窗口底部悬浮输入框：建议保持窗口底部悬浮的视觉感，但在分栏工作区中将输入框实际锚定到当前聊天面板底部，而不是横跨整个应用窗口，以免覆盖 Artifact 编辑器。需明确窗口缩放、窄屏、抽屉展开、输入法和多窗口状态下的避让规则。
+6. 66A 同窗口分栏 × 66B 右侧覆盖抽屉 × 66C 主窗口完整工作区：建议作为同一 Artifact 的三种空间视图：抽屉用于快速查看/轻量操作；分栏用于对话与编辑并行；完整工作区用于复杂编辑、多文件和深度项目工作。切换视图必须保留同一 Artifact ID、编辑状态、光标/滚动位置、未保存状态和版本上下文，不能因切换创建重复副本。三种模式的自动进入条件、返回路径及状态保持待细化。
+7. 67A 顶部标签页 × 67B 目录与标签页：建议采用 IDE 式结构：目录负责资源组织，顶部标签负责当前打开项，编辑器负责内容操作。关闭标签不删除资源；未保存状态需清晰提示；支持恢复最近关闭标签和会话恢复。标签页应引用 Library/项目中的资源实体，不应成为另一套文件存储。
+8. 68B 统一全局搜索 × 68C 搜索/命令/最近操作 × 68D 自然语言操作栏：建议建立统一 Command Center，支持搜索对话、项目、文件和 Artifact，浏览最近操作，执行明确命令，并允许自然语言描述操作。界面应清晰区分“搜索结果/建议”与“实际执行”。自然语言不得绕过权限系统；涉及文件修改、删除、外部发送或其他副作用时，遵循既有风险分级和授权策略，并在执行前呈现目标、范围和后果。
+9. 69B 自适应窗口尺寸 × 69C 布局预设 × 69D 显示器布局记忆：建议自适应规则处理当前可用空间，布局预设表达用户主动选择的工作模式，显示器记忆恢复窗口尺寸/位置及布局偏好。可以探索 Chat、Research、Development、Reading、Library 等预设。显示器断开、分辨率/DPI 变化或恢复位置不可见时，窗口必须回退到当前可见屏幕并保持可操作；不能将窗口恢复到不可达区域。
+10. 总体原则（提案）：空间行为应可预测、可逆、可记忆。自动适配不能夺走用户控制权；窗口和面板切换不应丢失工作状态；搜索与自然语言操作不能绕过授权；布局复杂度应随任务增长，而不是默认常驻。
+
+#### 当前设计目标
+
+- 明确上下文栏的拖动宽度、固定/自动收起优先级、模块记忆和恢复方式。
+- 确定情境自动展开的触发条件、动画及窄屏降级策略。
+- 确定内容区宽度优先级、用户覆盖规则和按任务保存的范围。
+- 定义会话滚动状态机、新消息提示、返回最新和滚动位置持久化。
+- 确定输入框在聊天列、窗口和分栏工作区中的实际锚定规则。
+- 定义抽屉、分栏、完整工作区之间的切换、返回、状态保持和多窗口边界。
+- 定义 Artifact 标签恢复、未保存状态、关闭行为和资源身份关系。
+- 设计 Command Center 的搜索/命令/自然语言分层、结果呈现和授权确认。
+- 定义多显示器窗口恢复、DPI/分辨率变化和布局预设的行为。
+- 导航第二层的触发方式、展开宽度、是否记住每个模块的状态。
+- 侧栏可配置的范围：仅模块顺序，还是包含分组、快捷入口和自定义空间。
+- Side Chats 的数据模型、上下文继承、回链和归档规则。
+- 顶栏显示哪些上下文指标，以及何时显示。
+- 自动收起的触发条件、用户开关与恢复方式。
+- 默认 Accent Theme；五种候选色的角色、适用范围与对比度。
+- 玻璃材质在 Light / Dark 下的透明度、模糊、边缘高光与折射强度。
+- 消息气泡的适用对象和长内容的切换阈值。
+- 常驻工具图标的具体清单、顺序及加号菜单的信息架构。
+- Provider / Model 选择器的分层方式、切换后生效范围及失败回退提示。
+- 附件托盘的文件状态、并发上传、失败恢复及大文件策略。
+- 点击录音、按住说话与悬浮语音控件之间的最终交互细节。
+- Agent 任务中心的视图、筛选、任务生命周期和后台运行边界。
+- 权限策略的优先级、授权范围、过期与撤销、风险分类和审计字段。
+- 多 Agent 编排模式、团队工作区和人工介入节点。
+- 重试策略、幂等性、检查点、回滚能力与补偿机制的产品表达。
+- 执行记录的数据结构、保留策略、敏感字段处理与多视图关系。
+- 35A 的准确含义：轻量成果是否始终留在对话内，还是仅默认以内嵌方式预览。
+- 独立工作空间是否为独立窗口、主窗口内全屏视图，或两者兼有。
+- 分栏与抽屉模式的切换规则、默认宽度、记忆策略和多显示器行为。
+- 多标签页的关闭、恢复、固定、分组和未保存状态提示。
+- 专业编辑器的首批 Artifact 类型与能力边界；源码/预览模式的适用类型。
+- 自动快照频率、版本去重、差异比较、分支合并及冲突解决规则。
+- 自动保存状态、离线编辑、同步冲突、显式版本确认和发布状态的区分。
+- 导出格式、格式转换限制、分享权限、协作编辑冲突和外部链接生命周期。
+- Library 的主数据归属、项目文件夹与全局索引关系、标签治理及跨会话引用权限。
+- 来源抽屉与 Artifact 工作区的协同方式。
+- 图标轨道与上下文面板的宽度、固定/收起/覆盖行为及状态记忆。
+- 上下文栏拖动宽度、自动收起保护条件、手动固定优先级与模块状态记忆。
+- 情境自动展开的触发条件、动画、窄屏降级和用户禁用选项。
+- 内容区最大宽度、任务默认宽度、用户手动覆盖优先级及宽度偏好的保存范围。
+- 会话滚动状态机、暂停跟随、新消息提示、返回最新及滚动位置恢复。
+- 输入框在窗口底部与聊天面板底部之间的锚定关系，以及窄屏/分栏/抽屉避让。
+- 抽屉、分栏、完整工作区之间的切换条件、返回路径、Artifact 身份与编辑状态保持。
+- 标签关闭/恢复、未保存状态、标签与 Library 资源实体的关系。
+- Command Center 中搜索、命令、最近操作和自然语言操作的分层与授权确认。
+- 多显示器窗口位置恢复、DPI/分辨率变化、显示器断开和布局预设优先级。
+- 极简标题栏中 Provider/Model、上下文状态和情境操作的可见范围与展开规则。
+- 用户气泡、AI 编辑式正文、任务卡和 Artifact 预览的排版边界与切换阈值。
+- 实体输入核心与玻璃外壳的透明度、模糊、边缘和焦点/输入状态。
+- Agent 状态卡的默认详细程度、展开层级与团队工作区触发条件。
+- 正文引用、文末来源、完整溯源详情与来源抽屉的层级及空间优先级。
+- 分栏、IDE 工作台和浮动抽屉之间的进入条件、切换方式和状态保持。
+- Library 三种视图的默认模式、视图记忆、资源类型规则及搜索入口。
+- 欢迎页文案、项目入口的数量/布局与首页视觉权重。
+- 默认 Accent 最终选择；酒红、暗金、暮鸢紫在 Light/Dark 下的完整色板和对比度。
+- Charter 与思源宋体的具体字重、行高、字距、中西文回退与渲染验证。
+- 定制图标网格、笔画粗细、尺寸等级、线性/实心状态映射及首批图标清单。
+- 圆角 Token、间距 Token、阴影层级和光学边缘的具体数值。
+- 玻璃透明度、模糊半径、边缘高光、背景适配算法和不适用场景。
+- 动效时长、缓动曲线、弹性参数、性能预算及减少动态效果策略。
+- 状态语义色、文字/图标冗余表达、色盲可辨识性与对比度验收。
+
+### 下一轮
+
+Phase 02｜Unified Interface Blueprint & Design QA：暂停增加抽象偏好题，整合五大核心页面、共享应用外壳、空间行为和视觉 Token，形成可交付给设计与工程 Owner 评审的第一版 LT Desktop Blueprint，并完成跨页面一致性、状态连续性、响应式与可访问性审查。
+
+### 决策治理
+
+- “用户已选择”表示用户在访谈中选中的方向，不等同于已冻结的最终规格。
+- “设计建议/提案”需要用户确认后才能转为正式决策。
+- 本文仅记录产品设计方向，不代表当前工程已有对应实现，也不授权改动现有代码、接口、数据或架构。
+- 后续轮次应追加日期与变更说明，保留此前选择和理由，不静默覆盖历史。
+
+### Round 11｜Five Core Screens · Visual Composition
+
+#### 用户已选择（2026-12-05）
+
+- 70 新对话首页：70A 中央编辑式欢迎页 + 70B 左对齐编辑式布局。
+- 71 普通对话页面：71A 中央阅读列。
+- 72 Agent 执行页面：72A 对话内嵌执行状态 + 72B 对话与右侧任务面板 + 72C 完整任务中心。
+- 73 Artifact 工作区：73B IDE 式完整工作台 + 73C 沉浸编辑器与对话抽屉。
+- 74 Library 资源库：74A 列表与预览 + 74C 目录与详情 + 74D 知识关系图谱。
+- 补充意见：无。
+
+#### 五大页面构图分析与建议裁决（提案，尚待用户确认）
+
+1. 70A 中央编辑式欢迎页 × 70B 左对齐编辑式布局：建议合并为同一欢迎页的两种构图状态，而非两个独立首页。空白新对话可使用中央欢迎标题与输入框，保留安静的视觉中心；出现近期项目、收藏或较多上下文时，可转为左对齐编辑式布局。开始输入后欢迎区域自然退出。需要通过实际窗口宽度与内容数量确定切换条件，避免两个视觉中心同时争夺注意力。
+2. 71A 中央阅读列：作为普通对话默认布局。阅读列在主内容工作区内居中，而非相对整个应用窗口居中；设置最大阅读宽度，长文、代码、表格和宽幅 Artifact 可按语义扩展。继续采用用户轻量气泡、AI 编辑式正文、正文内嵌来源与文末来源列表，以及聊天列底部的悬浮输入区域。
+3. 72A 对话内嵌执行 × 72B 对话与右侧任务面板 × 72C 完整任务中心：建议定义为同一任务的三级工作空间。普通短任务默认在对话中内嵌状态；持续执行、需要检查进度或授权的任务展开右侧任务面板；需要跨任务筛选、历史、恢复、审计或多 Agent 协作时进入完整任务中心。三个视图共享 Task ID、事件历史、权限状态和交付物引用。72D 未在本轮选择为独立默认页面，但 Round 06 已选择多 Agent 能力，因此多 Agent 团队工作区仍可作为任务中心的专项视图。
+4. 73B IDE 式完整工作台 × 73C 沉浸编辑器与对话抽屉：建议作为同一 Artifact 的两种工作模式。复杂代码、多文件或需要目录/标签/预览的任务采用 IDE 式工作台；长文写作、阅读和专注编辑采用沉浸式编辑器，对话通过抽屉按需唤出。二者必须共享同一 Artifact ID、版本历史、保存状态和编辑位置。IDE 是工作区组织模式，不意味着所有 Artifact 都要呈现代码编辑器；文档、表格、图片和演示文稿应使用匹配的专业编辑表面。
+5. 74A 列表与预览 × 74C 目录与详情 × 74D 知识关系图谱：建议作为 Library 内的三种视图。列表与预览适合全局检索、筛选和排序；目录与详情适合项目层级、资源管理和元数据查看；关系图谱用于探索人物、事件、项目、知识、对话、Artifact 和来源之间的真实关联。默认不建议以图谱作为 Library 首页；图谱节点和边必须来自可追溯的数据关系，提供筛选、聚焦和回到原始资源的路径，不能为了视觉效果推测或虚构关联。
+6. 跨页面一致性原则：五个页面共享全局图标轨道、可调节上下文栏、极简标题栏、主题/字体/圆角/间距/状态 Token；内容区则按任务语义改变。普通聊天保持中央阅读列；Agent 页面渐进展示执行信息；Artifact 页面切换专业编辑器；Library 页面切换资源视图。统一的是设计语言、导航和对象身份，不是强制每个页面使用相同的三栏布局。
+7. 输入框跨页面边界：Round 10 选择窗口底部悬浮输入框，但在分栏和完整工作区中，建议将输入框实际锚定到聊天面板或对话抽屉，不横跨整个窗口，也不覆盖编辑器。普通聊天常驻；Agent 任务视图根据对话区域保留输入；沉浸编辑器默认收起对话抽屉，按需唤出输入框；Library 和纯编辑场景不强制常驻聊天输入框。
+8. 导航与上下文栏边界：图标轨道作为稳定全局导航；第二层上下文栏根据 Home、Chat、Agent、Workspace、Library 展示对应目录或资源。情境自动出现不能造成页面宽度突变或丢失用户手动固定状态；用户拖动宽度和固定设置优先于自动布局建议。
+9. 建议的页面默认入口：新对话进入 Home；打开既有会话进入 Chat；任务运行时仍留在会话并可展开 Agent 面板；需要全局任务管理时进入 Task Center；打开复杂 Artifact 进入 IDE Workspace；专注写作/阅读可切换 Focus Editor；打开 Library 时默认列表与预览，按项目上下文切换目录详情或关系图谱。
+10. 总体裁决：LT 是统一外壳下的多工作环境产品。页面不追求视觉同构，而追求任务一致性、对象连续性和交互可预测性。工作模式切换不应复制任务或 Artifact，不应丢失编辑状态、滚动位置、授权状态或来源关系。
+
+#### 尚待验证与未决定事项
+
+- Home 中央/左对齐构图的触发条件、响应断点和最近项目展示数量。
+- Chat 阅读列的最大宽度、长文/代码/表格扩展规则。
+- Agent 三级视图的切换入口、Task Center 信息架构和多 Agent 专项视图。
+- Artifact 按类型选择 IDE 或 Focus Editor 的规则，以及首批专业编辑器范围。
+- Artifact 对话抽屉的宽度、输入框锚定、编辑状态保持和返回路径。
+- Library 三种视图的默认视图、视图记忆、图谱关系类型、过滤与聚焦规则。
+- 统一导航在五大页面中的上下文内容与宽度策略。
+- 输入框在 Chat、Agent、Workspace、Library 场景中的出现条件和锚定方式。
+- 五个页面的真实窗口尺寸、响应式断点、窄屏降级和多显示器验收。
+- 各页面共享组件的视觉 Token 与页面专属组件的边界。
+
+### Phase 02｜Unified Interface Blueprint & Design QA
+
+#### 阶段目标
+
+Round 11 之后暂停继续增加抽象偏好题，转入整合与规格化。以五个核心页面为对象，建立一份可以交给设计与工程 Owner 评审的第一版 LT Desktop Blueprint。
+
+#### 第一版页面蓝图
+
+| 页面 | 默认构图 | 主要区域 | 可切换模式 |
+| --- | --- | --- | --- |
+| Home | 中央编辑式欢迎页；有项目上下文时左对齐 | 欢迎区、悬浮输入框、轻量项目入口 | 中央/左对齐 |
+| Chat | 中央阅读列 | 会话标题、消息流、来源、聊天输入框 | 情境侧栏、沉浸阅读 |
+| Agent | 对话内嵌状态 | 对话、任务状态与授权入口 | 右侧任务面板、完整任务中心 |
+| Workspace | 按 Artifact 类型选择专业工作台 | 目录、标签、专业编辑器、预览 | IDE、沉浸编辑器与对话抽屉 |
+| Library | 列表 + 预览 | 搜索/过滤、资源列表、详情预览 | 目录详情、知识关系图谱 |
+
+#### 共享应用外壳
+
+- 左侧稳定图标轨道负责全局模块切换。
+- 可调节、可自动收起的上下文栏负责模块目录和当前上下文。
+- 顶部标题栏保持极简，呈现当前对象标题和 Provider/Model 概览。
+- 内容区按页面语义布局，避免强制统一三栏。
+- 玻璃仅用于输入框外壳、菜单、Command Center、抽屉等交互浮层；阅读和编辑表面保持稳定。
+- 主题、字体、圆角、间距、图标、边缘和状态反馈使用共享 Token。
+- 面板、任务和 Artifact 切换时保留稳定对象身份与工作状态。
+
+#### 设计 QA 验收维度
+
+1. 层级：首要任务是否一眼可见，次要信息是否通过渐进披露呈现。
+2. 空间：侧栏、内容、输入框和右侧面板是否争夺宽度；窄窗口下是否可操作。
+3. 一致性：共享组件是否保持一致，页面差异是否由任务语义解释。
+4. 连续性：会话、Task、Artifact、Library 资源和来源是否保持稳定 ID 与关联。
+5. 可逆性：抽屉、分栏、工作区和布局切换能否返回原状态。
+6. 可访问性：对比度、键盘操作、焦点、减少动态效果和状态冗余表达是否合格。
+7. 真实性：设计提案与当前工程实现明确区分，不将尚未实现的功能描述为已有能力。
+
+#### 阶段交付物
+
+- 五个核心页面的统一布局蓝图。
+- 全局导航和共享应用外壳规格。
+- 页面状态与布局切换矩阵。
+- 共享组件及页面专属组件清单。
+- 设计 Token 初稿及 Light/Dark 主题映射。
+- 窄窗口、多显示器和关键交互状态的验收清单。
+- 设计决策、未决事项、风险和工程依赖索引。
+
+## P2 补入 — 个人审美小元素（只补 P1 不管辖处）
+
+统一语法：暗色里保留颜色，华丽里保留克制，历史感里允许人工与未来感进入。机制：受控繁复、可见权限（第二层在靠近/悬停/选中时显影）、动态显影（细腻连续，排斥廉价塑料与死白反光）、结构先于装饰、喜欢有接口的复杂。以下为 2026-12-18 grill 决定，逐条执行，不得放大成整页风格：
+
+1. **砼核背景**：冰冷生硬的巨大空间，译为大留白冷灰质感，**只深色模式**；浅色保持暖瓷白实体底；两种模式文字后都不放混凝土纹理。
+2. **巴洛克装饰**：金饰银饰落在页面边角、交互层边框、画面暗纹（白背景灰色纹路、灰背景黑色纹路，同色异质）；衬线标题与分割线也采用巴洛克风格。只在边角与细节，不全身堆装饰。
+3. **强调色**：酒红是常驻单强调色（如聊天界面棕色强调），不是藏起显影。**红是日间（Light）强调色，克莱因蓝是夜间（Dark）强调色**，每种模式只启用一个。候选色值取欲望地图色板，冻结前验对比度：勃艮第系 #651F2B / #781926 / #80001E，克莱因蓝 #002FA7（深色下大概率需提亮变体，验证后定）。
+4. **材质**：液态玻璃是最爱，Apple 式真实折射，只在 P1 玻璃边界内的悬浮交互层；丝绒作背景板（吸光、低反光、缓慢流动光泽，在内容之后不在控件上）；液态金属与虹光印花集元素只出现在特定板块如任务栏，小面积，不作整页背景。
+5. **裂痕母题不用**（决定 D）。不加裂痕/战损/破碎完美元素。
+6. **场景强度统一中等**：美学是流派，不按场景稀释或放大；日常工具、Linmiu、公开页、IP 页同一中等强度。IP 影像本身仍以命典设定为准。
+7. **Y2K 小元素**：古早前卫质感加千禧低面数游戏质感（最终幻想、死或生），低面数渲染点缀、早期 3D 银色透明感、有限技术造型；不做整套复古皮肤。
+8. **可配置、默认克制**：暴露可调参数（强调色、密度、玻璃强度、P2 装饰开关/强度），默认克制，能力全有不等于默认全展开，设置不长成控制台。
+9. **影像选图不重要**：不为图片风格规则花 grill 或构建预算，选合理编辑式图片即可。
+10. **华丽密度看截图喊停**：无固定数值预算。构建后截真实宽度浅/深图给小帆，他喊停；未喊停前宁可少，信息密度已头痛时先砍 P2 不砍功能。
+
+## 工作流程与治理
+
+1. 建/改任何个人界面（空间、Linmiu、毕设、公开页、IP 页）前先读本 skill 与项目 DESIGN.md（色值 token 见 `humanistic_glass_design_md`）。
+2. 先 P1：骨架、组件、状态、密度、对比度，验收可用后再补 P2 小元素。
+3. 截图 360/768/1280 × Light/Dark 并真看：可读性、每模式单强调、玻璃只悬浮、装饰在边角不在内容上、无黑紫渐变/发光/大圆角卡片墙。
+4. 截图交小帆定华丽密度，定下的水平记入项目 DESIGN.md。
+5. 关系：`liquid_glass_ui`、`shader_gradient_bg` 实现材质；`taste_calibration`、`unslop_redesign`、`apple_hig_review`、`ui_ux_audit` 审查。冲突时本 skill 的 P1 赢通用审美建议，命典设定赢 P2 参照。
+6. 新偏好带来源与日期写入（Notion / 现场确认 / 推断分开）；冲突保留历史，改 grill 决定须重新 grill，不静默覆盖。
