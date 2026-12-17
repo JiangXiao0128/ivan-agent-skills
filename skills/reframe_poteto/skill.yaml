@@ -1,0 +1,8 @@
+name: reframe_poteto
+title: Reframe (土豆姐 expert-words method)
+description: Teach the expert words for what the user is building, borrow terms from 2-3 neighbouring fields that solved the same problem, then rewrite his description with the new vocabulary - 8-12 terms ranked by build impact, each with plain meaning, the part of his description it names, a verified real project/paper/system link, and what it lets him ask an agent for; disambiguate first when a description could name several problems, cut unconfirmable citations, no padding. Use when he knows the experience he wants but cannot name it, asks for /reframe, or a vague description needs professional vocabulary before building. Adapted from Lauren Tan (@poteto) pstack reframe in cursor/plugins; own wording, no scripts or hooks.
+category: Engineering
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

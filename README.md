@@ -173,3 +173,11 @@ Agent 技能根目录约定一致）。库内 `skills/` 为源真值（source of
 | humanizer_prose | `skills/humanizer_prose/` |
 | how_to_live_better_mining | `skills/how_to_live_better_mining/` |
 | marketing_sales_skills | `skills/marketing_sales_skills/` |
+## Muse 同步 Skill 第五批（2026-12-18）
+
+新增 2 个：personal_aesthetic（小帆个人审美流派，P1 Humanistic Glass 基调管交互、P2 个人审美补入小元素，2026-12-18 grill 定案：砼核背景大留白冷灰只深色、巴洛克金银饰边角/交互边框/暗纹/衬线标题分割线、酒红日间强调克莱因蓝夜间、液态玻璃最爱/丝绒背景板/液态金属虹光印花集特定板块如任务栏、裂痕不用、场景统一中等、Y2K 古早前卫低面数、可配置默认克制、影像不重要、华丽密度看截图喊停）；reframe_poteto（土豆姐 Lauren Tan @poteto 官方 pstack reframe 自有措辞适配，cursor/plugins 上游，教专家词+相邻领域借词+重写描述）。装前 SkillSpector 静态 --no-llm 扫描：personal_aesthetic 0/100 SAFE，reframe_poteto 8/100 SAFE。Codex 兼容；dsh/WorkBuddy 不兼容时 REA 适配。
+
+| Skill | 路径 |
+|---|---|
+| personal_aesthetic | `skills/personal_aesthetic/` |
+| reframe_poteto | `skills/reframe_poteto/` |
