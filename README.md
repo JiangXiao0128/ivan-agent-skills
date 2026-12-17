@@ -181,3 +181,7 @@ Agent 技能根目录约定一致）。库内 `skills/` 为源真值（source of
 |---|---|
 | personal_aesthetic | `skills/personal_aesthetic/` |
 | reframe_poteto | `skills/reframe_poteto/` |
+
+### personal_aesthetic reframe 优化（2026-12-18）
+
+按 reframe_poteto 方法优化第一批+第二批：文首加执行核心清单（P1 原文完整保留文末附录 A 作证据）、适用范围标注（全局原则/LT 专属/提案待确认/已被覆盖）、冲突覆盖表（强调色以 P2 酒红日间/克莱因蓝夜间为准，Round 02/08 候选作历史）、材质层级与砼核/丝绒二选一规则、语义令牌表（组件只引用语义令牌，候选值验对比度后冻结）、状态矩阵与验收清单。SkillSpector 静态 --no-llm 0/100 SAFE。
