@@ -1,6 +1,6 @@
 name: engineering_skill_router
 title: "Engineering Skill Router（该用哪个工程 skill / 流程路由）"
-description: "Route an engineering situation to the right skill or flow: idea to ship main flow, on-ramps for bugs, issue piles and foggy huge efforts, codebase-health upkeep, phase-boundary choices (continue, clear, handoff, subagent, compact). Use when unsure which engineering skill fits, what step comes next, or whether to skip a step. Adapted from mattpocock/skills ask-matt (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible."
+description: "Route an engineering situation to the right skill or flow: idea to ship main flow, on-ramps for bugs, issue piles and foggy huge efforts, codebase-health upkeep, phase-boundary choices (continue, clear, handoff, subagent, compact). Use when unsure which engineering skill fits, what step comes next, or whether to skip a step. Full inventory of all 93 Muse custom skills grouped by routing job (2026-12-18 snapshot, recount before trusting; update in same sync as any add/retire), design work routed via personal_aesthetic first, orca_isolated_pilot retired and never routed. Adapted from mattpocock/skills ask-matt (MIT); synced to GitHub ivan-agent-skills, Codex compatible."
 category: Engineering
 include_in_prompt: true
 skill_improvement:

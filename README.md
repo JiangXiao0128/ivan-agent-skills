@@ -185,3 +185,7 @@ Agent 技能根目录约定一致）。库内 `skills/` 为源真值（source of
 ### personal_aesthetic reframe 优化（2026-12-18）
 
 按 reframe_poteto 方法优化第一批+第二批：文首加执行核心清单（P1 原文完整保留文末附录 A 作证据）、适用范围标注（全局原则/LT 专属/提案待确认/已被覆盖）、冲突覆盖表（强调色以 P2 酒红日间/克莱因蓝夜间为准，Round 02/08 候选作历史）、材质层级与砼核/丝绒二选一规则、语义令牌表（组件只引用语义令牌，候选值验对比度后冻结）、状态矩阵与验收清单。SkillSpector 静态 --no-llm 0/100 SAFE。
+
+### 第一优先冲突修复（2026-12-18）
+
+按全量 skill 审计第一优先修复五处冲突：humanistic_glass_design_md 与 liquid_glass_ui 对齐 personal_aesthetic 定案（酒红日间 Light 强调、克莱因蓝夜间 Dark 强调，暗金降为巴洛克装饰金、暮鸢紫已覆盖不启用、墨绿淘汰；DESIGN.md 模板令牌同步，夜间克莱因蓝为提亮候选 #4D7CFF 待截图冻结）；frontend_design 加边界（个人界面先读 personal_aesthetic，令牌取 humanistic_glass_design_md，aesthetic risk 只花在定案未管辖的轴上）；engineering_skill_router 更新为全量 93 个 Muse custom skill 路由清册（按路由职责分组，加/退役同批更新清册）；orca_isolated_pilot 退役标注（不装、不试点、不路由，历史评估记录保留，重开需小帆明确新决定+重新审计）。SkillSpector 静态 --no-llm：liquid_glass_ui / engineering_skill_router / orca_isolated_pilot 0/100 SAFE，frontend_design 12/100 SAFE（既有来源路径误报），humanistic_glass_design_md 37/100 CAUTION（既有审计文本关键词误报，文件内已记录人工审计）。

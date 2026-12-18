@@ -5,14 +5,17 @@ description: >-
   Warm porcelain light / obsidian dark, following the system theme by default.
   Editorial serif reading with quiet sans UI and mono numerals; glass is an
   interaction material for floating chrome only, content sits on solid
-  surfaces. One accent at a time. Hex values below are CANDIDATE starting
-  points (contrast-checked 2026-12-17), not settled canon: the settled record
-  is the user's Notion design log; replace values there first, then here.
+  surfaces. One accent per mode: wine red is the Light (daytime) accent,
+  Klein blue is the Dark (night) accent (personal_aesthetic grill,
+  2026-12-18). Hex values below are CANDIDATE starting points
+  (contrast-checked 2026-12-18), not settled canon: the settled record is
+  the user's Notion design log plus personal_aesthetic; replace values
+  there first, then here.
 colors:
-  primary: "#7A1E2B"
+  primary: "#781926"
   on-primary: "#FFFFFF"
-  accent-gold: "#7D6228"
-  accent-violet: "#5B4A6E"
+  ornament-gold: "#967130"
+  ornament-silver: "#7E807F"
   light:
     surface: "#F7F3EC"
     surface-container: "#FFFFFF"
@@ -25,10 +28,10 @@ colors:
     on-surface: "#EDE8DF"
     on-surface-muted: "#B8B0A4"
     outline: "#3A362F"
-    primary: "#D98A94"
+    primary: "#4D7CFF"
     on-primary: "#1C1A17"
-    accent-gold: "#C9A959"
-    accent-violet: "#B3A3C7"
+    ornament-gold: "#B18739"
+    ornament-silver: "#95989D"
 typography:
   headline-lg:
     fontFamily: "Iowan Old Style, Palatino Linotype, Palatino, Georgia, Songti SC, STSong, serif"
@@ -129,15 +132,25 @@ progressively, and every screen separates its jobs instead of merging them.
 
 ## Colors
 
-One accent at a time. Burgundy wine red is the default accent; dark gold is
-a highlight only, never a second accent beside burgundy; dusk violet is an
-alternative theme, not an addition. Neutrals are warm in both modes — no
-blue-grey SaaS neutrals, no black-purple gradients, no glow. Dividers are
-thin warm-grey lines (`outline`), shadows are barely-there. Candidate hex
-values in the token block were contrast-checked on 2026-12-17 (body text
-13.6:1 light / 14.2:1 dark; muted 6.7:1 / 8.1:1; burgundy on porcelain
-9.3:1; white on burgundy 10.3:1) and stay candidates until the user's design
-log settles them.
+One accent per mode, settled 2026-12-18 in `personal_aesthetic`: **wine
+red is the Light (daytime) accent; Klein blue is the Dark (night) accent**,
+a standing single accent in each mode, not a hidden reveal, and the other
+colour does not join in the same mode. This supersedes the older candidate
+layers (Round 02 five candidates / default undecided, Round 08 three
+candidates with Klein blue removed): ink green is eliminated, dark gold is
+demoted to the `ornament-gold` baroque edge-decoration token (with
+`ornament-silver`), and dusk violet is a historical candidate that is not
+enabled. Neutrals are warm in both modes — no blue-grey SaaS neutrals, no
+black-purple gradients, no glow. Dividers are thin warm-grey lines
+(`outline`), shadows are barely-there. Candidate hex values in the token
+block were contrast-checked on 2026-12-18 (body text 13.6:1 light / 14.2:1
+dark; muted 6.7:1 / 8.1:1; wine red #781926 on porcelain 9.7:1, white on it
+10.7:1; Klein blue original #002FA7 on obsidian only 1.6:1, so the dark
+`primary` #4D7CFF is a lifted-variant candidate at 4.7:1 on obsidian and
+4.7:1 under dark on-primary text; ornament gold 4.0:1 light / 5.3:1 dark,
+ornament silver 3.6:1 light / 6.0:1 dark — decoration only, never text).
+All values stay candidates until screenshot review freezes them; the accent
+roles themselves are settled and change only by re-grilling.
 
 ## Typography
 
@@ -178,7 +191,8 @@ restrained fade.
 
 ## Components
 
-Primary button carries the single accent; secondary actions are quiet
+Primary button carries the mode's single accent (wine red in Light, Klein
+blue in Dark); secondary actions are quiet
 surface buttons with a hairline outline. Cards are solid with a hairline
 border and near-invisible shadow. The floating toolbar is the one place
 glass material is expected; its solid fallback is the design baseline.
@@ -186,7 +200,9 @@ glass material is expected; its solid fallback is the design baseline.
 ## Do's and Don'ts
 
 - Do follow the system light/dark theme by default, in both modes warm.
-- Do keep one accent per screen; gold highlights, violet is a theme swap.
+- Do keep one accent per mode: wine red by day, Klein blue by night.
+  Ornament gold/silver stay at baroque edges; dusk violet is superseded and
+  ink green eliminated — do not re-enable either as an accent.
 - Do put glass only on floating interaction chrome over solid content.
 - Don't use black-purple gradients, glow, or neon of any kind.
 - Don't build walls of large-radius cards or whole-page transparent glass.

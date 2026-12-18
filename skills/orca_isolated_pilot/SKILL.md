@@ -1,4 +1,15 @@
-# Orca Isolated Pilot
+# Orca Isolated Pilot — RETIRED 2026-12-18, do not pilot
+
+> **退役标注 (2026-12-18): this skill is retired / skipped.** The earlier
+> "isolated pilot after the exam" verdict is superseded. Do not install
+> Orca, do not schedule or propose the pilot, and do not route work here
+> (`engineering_skill_router` lists it as retired). The text below is kept
+> only as the historical evaluation record — why the worktree-per-agent
+> idea was attractive and why the control-plane risk and cost were not
+> worth it. Reopening requires the user's explicit new decision plus a
+> fresh audit; an agent must never revive it from this file alone. For
+> parallel work use plain git worktrees with the existing agents, or Muse
+> subagents/workflows inside their approval gates.
 
 ## Source, license and audit
 
@@ -13,7 +24,8 @@
 - NOT adopted: the binary/app itself (not installed), mobile
   companion/relay, SSH remote worktrees, computer-use features,
   orchestration daemon, any upstream code or wording.
-- Sync to GitHub ivan-agent-skills: pending.
+- Sync to GitHub ivan-agent-skills: synced; retired status synced
+  2026-12-18 so other agents pulling the repo see the退役标注 first.
 
 ## What Orca is
 
@@ -32,8 +44,10 @@ which means behaviour churn and immature corners.
 
 ## Verdict for 小帆
 
-**Worth an isolated pilot after the exam; not worth main-machine
-full-permission control, and not now.** Reasoning:
+**Historical verdict, superseded 2026-12-18: retired, do not pilot.**
+The original wording was "worth an isolated pilot after the exam; not
+worth main-machine full-permission control, and not now" — kept below as
+reasoning history, no longer an instruction. Reasoning was:
 
 - The worktree-per-agent model is genuinely the right answer to
   "several agents, one repo" — and 小帆 already runs multiple
@@ -53,7 +67,7 @@ full-permission control, and not now.** Reasoning:
   plane is exactly the kind of system-maintenance project that
   eats mainline hours. Pilot timebox: one evening, post-exam.
 
-## Pilot protocol (isolated, reversible)
+## Pilot protocol (historical record only — do not execute)
 
 1. **Throwaway first.** Install only after verifying LICENSE +
    release source; first repo is a disposable test repo, not
@@ -103,3 +117,6 @@ full-permission control, and not now.** Reasoning:
   single-level fan-out is proven boring and predictable.
 - Nothing before the exam. This skill existing is not a reason
   to install anything tonight.
+- Retired 2026-12-18: this file existing is not a reason to install,
+  pilot, or propose Orca at any later date either. Only the user's
+  explicit new decision, with a fresh audit, reopens it.

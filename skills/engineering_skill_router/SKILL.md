@@ -4,7 +4,8 @@
 
 - Adapted in Muse on 2026-12-17 from mattpocock/skills (upstream: engineering/ask-matt (+ its phase-boundary notes)), MIT License, commit 0cf239c, rewritten in this adaptation's own words. No upstream text, scripts, or hooks were copied or run; no config was changed and no MCP was registered.
 - SkillSpector static scan (`--no-llm`) on 2026-12-17: 0/100 LOW SAFE, no executable scripts. 
-- 同步状态：待同步 GitHub 真源 ivan-agent-skills，Codex 兼容。Plain Markdown, no host-specific tool names in the rules, so Codex / WorkBuddy / dsh can read it as-is; adapt the wrapper if a host's format differs, not the rules.
+- 同步状态：已同步 GitHub 真源 ivan-agent-skills；2026-12-18 更新为全量 93 个 Muse custom skill 的路由清册（见下「全量清册」），并标注 orca_isolated_pilot 退役。Codex 兼容。Plain Markdown, no host-specific tool names in the rules, so Codex / WorkBuddy / dsh can read it as-is; adapt the wrapper if a host's format differs, not the rules.
+- Maintenance rule (so this router stops expiring): every time a skill is added, retired, or materially rescoped, update the inventory below in the same sync. The count is a dated snapshot — recount the skill directories before trusting it; each skill's own `skill.yaml` description is the trigger authority and its `SKILL.md` is the behaviour authority. This router's one-liners are orientation only.
 
 ## When to use
 
@@ -45,8 +46,119 @@ A phase is a chunk of work (the grilling, the build, the QA). Decide only at the
 
 ## Standalone routes
 
-- Knowledge lives in someone else's head → `decision_questionnaire`. A step only a human can perform → `human_steps_wizard`. A message that did not land → `plain_reexplain`. Reading legwork against primary sources → `primary_source_research` (its output feeds the sharpening step; it does not replace thinking). Recurring-life workflow specs → `workflow_loop_spec`. Docs-site target state → `docs_site_target`. Designing an agent software factory → `software_factory_language`. Writing from raw material → `writing_process`.
-- Teaching/learning a concept → `socratic_tutor` (installed). Writing skills or agent-facing docs → `skill_creator` (installed). Destructive-command guard and office-hours questioning → `gstack_review_guard` (installed).
+- Knowledge lives in someone else's head → `decision_questionnaire`. A step only a human can perform → `human_steps_wizard`. A message that did not land → `plain_reexplain`. Reading legwork against primary sources → `primary_source_research` (its output feeds the sharpening step; it does not replace thinking). Recurring-life workflow specs → `workflow_loop_spec`. Docs-site target state → `docs_site_target`. Designing an agent software factory → `software_factory_language`. Writing from raw material → `writing_process`. A thing the user can describe but cannot name → `reframe_poteto` (expert vocabulary first, then build). Re-deriving why existing/AI-written code is shaped as it is → `rederive_code`.
+- Teaching/learning a concept → `socratic_tutor`. Writing skills or agent-facing docs → `skill_creator`; distilling a good session into a cheaper-model skill → `skill_distill_loop`; scanning a third-party skill before installing → `skillspector_tool`; turning a book/document into a skill → `book_to_skill`. Destructive-command guard and office-hours questioning → `gstack_review_guard`.
+- Design/UI work does not start from taste: personal surfaces read `personal_aesthetic` first (settled school, wine-red Light / Klein-blue Dark accent), tokens from `humanistic_glass_design_md`, composition inside that boundary via `frontend_design`, material via `liquid_glass_ui` / `shader_gradient_bg`, review via `ui_ux_audit` / `taste_calibration` / `hallmark_floor_gate` / `impeccable_detector` / `unslop_redesign` / `accessibility_web` / `apple_hig_review`.
+- Retired, never route here: `orca_isolated_pilot` (退役 2026-12-18, historical record only). Parallel coding uses plain git worktrees + existing agents or Muse subagents/workflows; reopening Orca needs the user's explicit new decision plus fresh audit.
+
+## 全量清册：93 个 Muse custom skill 路由表 (2026-12-18 snapshot)
+
+Scope: the 93 Muse custom skills synced to `ivan-agent-skills` under
+`skills/`. Grouped by routing job; within a group, pick by the situation
+named, then read that skill before acting. A skill appearing here is not a
+recommendation to use it — gates inside each skill (authorization, cost,
+exam/mainline timing) still apply.
+
+### 工程主流程与纪律 (idea → shipped, debugging, review)
+
+`engineering_skill_router` (this file) · `grill_interview` (stress-test a
+plan to decision closure) · `domain_modeling` (glossary/ADR paper trail) ·
+`throwaway_prototype` (runnable answer to one design question) ·
+`spec_and_tickets` (spec → tracer-bullet tickets) ·
+`engineering_implement` (build from spec/tickets) · `tdd_red_green`
+(test-first loop) · `spec_standards_review` (standards vs spec review) ·
+`pr_description` (PR body) · `agent_session_retro` (session retrospective) ·
+`issue_triage` (incoming issue pile) · `systematic_debugging` (broken and
+resisting diagnosis) · `codebase_architecture` (deep modules/seams) ·
+`wayfinder_planning` (huge foggy effort) · `decision_questionnaire`
+(blocker in someone else's head) · `human_steps_wizard` (human-only steps) ·
+`session_handoff` (compact for a fresh agent) · `karpathy_discipline`
+(smallest surgical solution) · `ponytail_reuse` (least new code, reuse
+first) · `rtk_output_compression` (token-saving command output) ·
+`gstack_review_guard` (multi-perspective diff review + destructive guard) ·
+`software_factory_language` (agent software-factory vocabulary) ·
+`docs_site_target` (docs-site target state) · `cli_anything_builder`
+(agent-native CLI for existing software) · `mcp_builder` (MCP server /
+connector) · `graphify_code_graph` (local code knowledge graph) ·
+`playwright_cli_testing` (repeatable browser UI verification) ·
+`visual_testing` (screenshot baselines) · `rea_reverse_engineering`
+(lawful binary/app reverse engineering) · `autoresearch_experiments`
+(overnight single-GPU training loops) · `firecrawl_web_markdown` (public
+JS-rendered page → Markdown, second tool only)
+
+### 安全与审计
+
+`security_audit` (codebase security audit) · `agentic_actions_auditor`
+(CI agent prompt-injection paths) · `skillspector_tool` (scan third-party
+skills before installing) · `agent_reach_guardrails` (login-walled/Chinese
+platform reading guardrails, no cookie extraction)
+
+### 设计 / UI / 审美 (settled school governs personal surfaces)
+
+`personal_aesthetic` (governing record: P1 Humanistic Glass + P2补入，
+wine-red Light / Klein-blue Dark) · `humanistic_glass_design_md` (token
+DESIGN.md, lint/diff) · `frontend_design` (composition inside the settled
+boundary) · `liquid_glass_ui` (floating refraction material) ·
+`shader_gradient_bg` (ambient shader backdrop) · `design_md_reference`
+(DESIGN.md anatomy reference, no brand copying) · `ui_ux_pro_max_reference`
+(pre-build brief method only) · `ui_animation` (motion discipline) ·
+`emil_ui_details` (non-motion interface details) · `diagram_design`
+(editorial HTML/SVG diagrams) · `dashboard_honest_data` (honest data
+surfaces) · `ui_ux_audit` (measured interface audit) · `taste_calibration`
+(showcase-surface taste) · `hallmark_floor_gate` (tiered design gates) ·
+`impeccable_detector` (AI-slop detector + refinement words) ·
+`unslop_redesign` (redesign template-looking UI) · `accessibility_web`
+(WCAG 2.2 AA audit) · `apple_hig_review` (iPhone-facing UI review)
+
+### 游戏 / IP / 媒体创作
+
+`game_studio_workflow` (light studio skeleton) · `gamedev_engine_router`
+(identify engine first) · `ue_engine_control` (Unreal via MCP, gated) ·
+`opengame_craft` (game craft/QA handbooks) · `novel_to_game` (story → game
+adaptation) · `sculta_forma_props` (hard-surface props → GLB) ·
+`acestep_music` (BGM/score on own GPU endpoint, gated) · `hyperframes`
+(deterministic HTML video) · `video_shotcraft` (product promo from page
+captures) · `storyboard_short_film` (multi-segment generated short film) ·
+`rea_video` (shot-by-shot video reverse engineering)
+
+### Agent / 记忆 / Skill 治理
+
+`context_engineering` (what the agent sees, when) · `memory_claim_audit`
+(claim-by-claim memory fact-check) · `memory_compression` (cross-session
+compression mechanisms) · `nuwa_distillation` (distill a public figure/topic
+from public sources) · `skill_creator` (create/evaluate skills) ·
+`skill_distill_loop` (teacher → student skill trials) · `book_to_skill`
+(book/document → skill) · `wechat_ilink_bridge` (WeChat iLink, owner-only,
+audit-gated) · `workflow_loop_spec` (recurring workflow specification)
+
+### 研究 / 知识 / 写作 / 学习
+
+`primary_source_research` (high-trust primary sources) ·
+`last30days_research` (recent community signals, public only) ·
+`reframe_poteto` (expert vocabulary for an unnamed thing) ·
+`plain_reexplain` (re-pitch what did not land) · `writing_process`
+(fragments → beats → shape) · `humanizer_prose` (remove AI-prose tells) ·
+`academic_integrity_writing` (integrity-gated academic writing) ·
+`socratic_tutor` (mastery tutoring) · `rederive_code` (re-derive code
+decisions Socratically) · `study_pack_flashcards` (notes/quiz/flashcards
+with source quotes) · `notion_obsidian_sync` (Notion → Obsidian pull-only) ·
+`obsidian_markdown_bases` (Obsidian Markdown/Bases) · `markitdown_tool`
+(local documents → Markdown) · `officecli_tool` (docx/xlsx/pptx via
+OfficeCLI)
+
+### 生活 / 工作 / 沟通
+
+`adhd_action_first` (action-first work replies with depth) ·
+`scheduled_briefing_delivery` (scheduled briefing language/format gates) ·
+`career_ops_jobsearch` (job fit, résumé, applications — never auto-apply) ·
+`marketing_sales_skills` (positioning, copy, pricing, honest outreach) ·
+`how_to_live_better_mining` (evidence-graded life-decision handbook mining)
+
+### 已退役 (retired — historical record only, never route)
+
+`orca_isolated_pilot` — 退役 2026-12-18. Do not install, pilot, propose or
+route work to Orca; see its file header. Parallel work: plain git worktrees
++ existing agents, or Muse subagents/workflows.
 
 ## Red lines
 

@@ -1,6 +1,6 @@
 name: orca_isolated_pilot
-title: Orca Isolated Pilot
-description: Evaluate and pilot Orca-style multi-agent parallel worktree desktops in isolation only - one worktree and branch per agent, throwaway repo first, approval gates before merge or shell access, no full-permission control of the main machine, cost multiplication accounted, compared against ClawChat and plain git worktrees. Adapted from stablyai/orca (MIT); pending sync to GitHub ivan-agent-skills, Codex compatible.
+title: "Orca Isolated Pilot (RETIRED 2026-12-18 - do not pilot)"
+description: RETIRED 2026-12-18, do not use - historical evaluation record only, do not install, pilot, propose or route to Orca; reopening needs the user's explicit new decision plus fresh audit. Formerly: evaluate and pilot Orca-style multi-agent parallel worktree desktops in isolation only - one worktree and branch per agent, throwaway repo first, approval gates before merge or shell access, no full-permission control of the main machine, cost multiplication accounted, compared against ClawChat and plain git worktrees. Adapted from stablyai/orca (MIT); synced to GitHub ivan-agent-skills with retired status, Codex compatible.
 category: Engineering
 include_in_prompt: true
 skill_improvement:

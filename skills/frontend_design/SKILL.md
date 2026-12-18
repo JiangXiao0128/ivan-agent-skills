@@ -4,9 +4,15 @@
 
 - Adaptation note: combined with the user's standing preferences: structures that can be seen whole, elegant with breathing room rather than merely complete, and IP or iTaror aesthetics that must never be averaged into an industry-standard look.
 
+## Boundary first: the settled aesthetic governs personal surfaces
+
+- For any of the user's own surfaces — spaces, Linmiu, graduation project, public or IP pages, dashboards, tools — read `personal_aesthetic` before designing. It is the grilled, settled record (2026-12-18): P1 Humanistic Glass is the main body governing interaction and carrying most of the design (glass for the interaction layer, serif for the content layer, warm porcelain Light / obsidian Dark following the system, solid content surfaces, progressive disclosure); P2 personal taste补入 only as small elements (砼核 cold vast background in Dark only, baroque gold/silver corners, interaction borders, 暗纹 and serif titles/dividers, **wine-red Light accent and Klein-blue Dark accent**, liquid glass on floating chrome, velvet background board, liquid-metal/iridescent panels such as the taskbar, Y2K low-poly accents, no crack motif, uniform medium intensity, configurable with restrained defaults, ornament density settled by screenshot).
+- Token values come from `humanistic_glass_design_md`; floating material from `liquid_glass_ui`. This skill's job inside that boundary is composition, hierarchy, subject grounding and anti-template judgement — not re-deciding palette, accent, type roles or material boundary. An "aesthetic risk" may only be spent on axes the settled record leaves open; it never overrides P1, never re-enables superseded candidates (dusk violet accent, ink green, gold as a second accent), and never dilutes P2 per scene or inflates it into a costume.
+- If a brief genuinely conflicts with the settled record, name the conflict and follow the record unless the user explicitly re-grills the decision. Do not average the two into a compromise nobody chose.
+
 ## Start from the subject, not the template
 
-- Approach the work as the design lead at a studio known for giving every client a distinct visual identity. The client has already rejected anything cliché or templated, so make deliberate, opinionated choices about palette, typography and layout that are specific to this brief, and take an aesthetic risk when it is justified.
+- Approach the work as the design lead at a studio known for giving every client a distinct visual identity. The client has already rejected anything cliché or templated, so make deliberate, opinionated choices about palette, typography and layout that are specific to this brief, and take an aesthetic risk when it is justified — on the user's own surfaces, only within the `personal_aesthetic` boundary above: distinctiveness comes from subject, composition and P2 small elements, not from breaking the settled school.
 
 - Ground every choice in the subject matter. If the brief does not identify the product, audience and primary job, propose one concrete version of each and confirm before designing. The subject's industry, materials and vernacular are where distinctive choices come from.
 
@@ -18,7 +24,7 @@
 
 ## Plan before building
 
-- Work in two passes. First write a short design plan: a compact token system of 4-6 named hex colors, the typefaces and their roles, a layout concept in one-sentence prose with rough wireframes and alignment guidance, and the principles that make this page unlike any other.
+- Work in two passes. First write a short design plan: a compact token system of 4-6 named hex colors, the typefaces and their roles, a layout concept in one-sentence prose with rough wireframes and alignment guidance, and the principles that make this page unlike any other. On the user's own surfaces the token system is not invented per page: start from `personal_aesthetic` + `humanistic_glass_design_md` (wine red by day, Klein blue by night, ornament gold/silver at edges) and state only what this surface genuinely adds.
 
 - Then review the plan against the brief before writing code. If any part reads like the generic default for any similar page rather than a choice for this brief, revise that part and say what changed and why. Only build after the plan's uniqueness is confirmed.
 
@@ -36,7 +42,7 @@
 
 ## Refuse the AI template face
 
-- Check the plan against the looks AI-generated design currently clusters around, and treat each as a default to justify or replace: warm cream background with high-contrast serif and terracotta accent; near-black background with a single acid-green or vermilion accent; broadsheet layout with hairline rules, zero radius and dense columns; the SaaS card kit of identical rounded cards with one radius, one soft grey shadow and decorative gradient washes; and template chrome such as tracked-out all-caps eyebrows above every heading, middle-dot meta strings, em-dash labels, tinted near-black standing in for black, monospace for small data labels, and arrows appended to every link.
+- Check the plan against the looks AI-generated design currently clusters around, and treat each as a default to justify or replace: warm cream background with high-contrast serif and terracotta accent (note: the user's settled warm-porcelain + serif + wine-red school superficially resembles this cluster but is a grilled written record, not a template default — do not "fix" it into novelty; the anti-template work there is composition, density and P2 detail, and Dark mode's Klein blue breaks the cluster outright); near-black background with a single acid-green or vermilion accent; broadsheet layout with hairline rules, zero radius and dense columns; the SaaS card kit of identical rounded cards with one radius, one soft grey shadow and decorative gradient washes; and template chrome such as tracked-out all-caps eyebrows above every heading, middle-dot meta strings, em-dash labels, tinted near-black standing in for black, monospace for small data labels, and arrows appended to every link.
 
 - Open with the most characteristic thing in the subject's world, in its most appropriate form: a headline, an image, an animation, a live demo or an interactive moment. A big number with a small label, supporting stats and a gradient accent is the default hero; use it only when it is truly the best option.
 
@@ -48,7 +54,7 @@
 
 ## Build, then critique
 
-- Spend boldness in one place. Let one element be the memorable thing, keep everything around it quiet and disciplined, and cut any decoration that does not serve the brief.
+- Spend boldness in one place. Let one element be the memorable thing, keep everything around it quiet and disciplined, and cut any decoration that does not serve the brief. On personal surfaces that one place is normally a P2 small element (baroque corner/border, 暗纹 reveal, iridescent taskbar panel, low-poly accent) inside a quiet P1 skeleton, with density settled by screenshot.
 
 - Build to a quality floor without announcing it: responsive down to mobile, visible keyboard focus, reduced motion respected, accessible contrast, harmonious palettes. Watch CSS selector specificity so padding and margin rules do not silently cancel each other.
 

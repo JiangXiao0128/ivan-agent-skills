@@ -1,6 +1,6 @@
 name: frontend_design
 title: Frontend Design
-description: Give distinctive, intentional visual design direction when building or restyling a web page, app UI, space, dashboard, portfolio, game or IP site, merging or splitting a set of spaces, or when a design looks generic or templated, checking the user's written design record before treating a passing spec as settled.
+description: Give distinctive, intentional visual design direction when building or restyling a web page, app UI, space, dashboard, portfolio, game or IP site, merging or splitting a set of spaces, or when a design looks generic or templated, checking the user's written design record before treating a passing spec as settled. On the user's own surfaces personal_aesthetic governs (P1 Humanistic Glass main body, P2 small elements, wine-red Light / Klein-blue Dark accent, grilled 2026-12-18) with tokens from humanistic_glass_design_md; aesthetic risk is spent only on axes the settled record leaves open and never overrides it.
 category: Creation
 include_in_prompt: true
 skill_improvement:

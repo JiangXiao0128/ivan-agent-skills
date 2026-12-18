@@ -31,13 +31,24 @@
 
 ## Standing design rules (user's Humanistic Glass — non-negotiable)
 
+Governing record: `personal_aesthetic` (P1 Humanistic Glass main body + P2
+small-element补入， grilled 2026-12-18) decides preference and adjudication;
+`humanistic_glass_design_md` holds the token values. This skill only
+implements the floating material inside that boundary. Liquid glass is the
+user's favourite material — Apple-style real refraction — which is exactly
+why its boundary matters: favourite does not mean everywhere.
+
 - Glass is interaction material only: floating toolbar, command palette, drawer,
   menu/popover, segmented control, temporary status overlay. Main content, long
   text, tables and data cards use stable solid surfaces. Never whole-page glass,
   never a wall of glass cards, never glass-in-glass nesting beyond one level.
 - Palette: warm porcelain light / obsidian dark, follow system by default.
-  Single accent at a time — burgundy wine red default, dark gold only as a
-  highlight, dusk violet as alternative theme. No black-purple gradients, no
+  Single accent per mode — **wine red is the Light (daytime) accent, Klein
+  blue is the Dark (night) accent** (2026-12-18 grill; the other colour does
+  not join in the same mode). Dark gold is baroque ornament gold only, dusk
+  violet is superseded and not enabled, ink green is eliminated. Glass tint,
+  focus rings and selected states on glass take the current mode's accent
+  token, never a hard-coded red or blue. No black-purple gradients, no
   glow, no oversized radii. Soft medium radius: overlays/drawers 18-20px,
   controls 8-12px, capsule only where the control is truly a capsule.
 - Typography unchanged by glass: serif titles/reading, sans UI, mono numbers.
@@ -68,7 +79,8 @@
 - `prefers-reduced-transparency: reduce` → solid surface, no blur.
   `prefers-reduced-motion: reduce` → no drop travel, wobble, ripple or spring;
   state changes are instant. Respect both in JS as well as CSS.
-- Focus rings stay visible on glass (accent outline, offset); glass must never
+- Focus rings stay visible on glass (current mode's accent outline — wine
+  red in Light, Klein blue in Dark — with offset); glass must never
   swallow pointer events meant for content beneath except on the control itself.
 
 ## Performance budget
@@ -88,4 +100,6 @@
 - dashersw: `tintOpacity` 0.2-0.35, edgeIntensity ~0.02, rimIntensity ~0.08,
   blurRadius 5-8. Warp off for toolbars/menus (centre distortion hurts text).
 - millkivey: `--glass-blur` 4-6, `--glass-depth` 30-45, `--glass-bezel` 18-26,
-  accent var set to the theme accent. `clear` type only over photos/video.
+  accent var set to the theme accent token (wine red Light / Klein blue
+  Dark, from `humanistic_glass_design_md`). `clear` type only over
+  photos/video.

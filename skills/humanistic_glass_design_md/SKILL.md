@@ -29,15 +29,19 @@
   `npx` fetch in a context that holds credentials. `export` succeeds even
   when lint findings exist — gate on `lint` separately. Spec version is
   `alpha`; expect schema movement and re-check `spec --rules` after upgrades.
-- Sync status: pending sync to the GitHub source-of-truth repo
-  `ivan-agent-skills` (user's standing rule). Written to be agent-neutral
-  (Codex-compatible): no vendor-specific tool names in the body.
+- Sync status: synced to the GitHub source-of-truth repo
+  `ivan-agent-skills` (user's standing rule); aligned 2026-12-18 with
+  `personal_aesthetic`. Written to be agent-neutral (Codex-compatible):
+  no vendor-specific tool names in the body.
 
 ## What this skill is for
 
-Companion to the design skills, not a replacement: frontend design decides
-how a surface should look, liquid glass decides the floating material, this
-skill keeps the decisions from drifting. One `DESIGN.md` per project/space
+Companion to the design skills, not a replacement: `personal_aesthetic`
+governs preference and adjudication (P1 Humanistic Glass main body, P2
+small-element补入， grilled 2026-12-18), frontend design works inside that
+boundary, liquid glass decides the floating material, this skill holds the
+token values so the decisions do not drift. On any accent conflict,
+`personal_aesthetic` wins and this file gets updated to match. One `DESIGN.md` per project/space
 family holds the tokens (normative values) and the rationale (why), so every
 later session and every agent reads the same source instead of re-deriving
 the look from memory or from a passing remark.
@@ -47,20 +51,26 @@ the look from memory or from a passing remark.
 `DESIGN.md` beside this file is the Humanistic Glass starting template:
 warm porcelain light / obsidian dark following the system, glass only as
 interaction overlay material over solid content, serif titles and reading /
-sans UI / mono tabular numerals, one accent at a time (burgundy wine red
-default, dark gold as highlight only, dusk violet as alternative theme),
+sans UI / mono tabular numerals, one accent per mode — **wine red is the
+Light (daytime) accent, Klein blue is the Dark (night) accent**
+(2026-12-18 grill decision in `personal_aesthetic`; dark gold is demoted to
+baroque ornament gold, dusk violet is a superseded historical candidate and
+is not enabled, ink green is eliminated),
 soft medium radii (controls 8–12px, panels 18px, overlays 18–20px), thin
 warm-grey dividers, near-invisible shadow, balanced density with
 progressive disclosure. Forbidden everywhere: black-purple gradients, glow,
 large-radius card walls, whole-page glass, generic SaaS styling.
 
-Status of the values: the rules above are settled; the hex values in the
-template are contrast-checked candidates, not canon. The user's written
-design log (Notion, Humanistic Glass v0.1 — still an in-progress interview,
-originally scoped to one project) governs. When log and template disagree,
-the log wins and the template gets updated; never the reverse. Mark any
-value copied from a proposal rather than a decision as candidate in the
-file, exactly as the template does.
+Status of the values: the rules above are settled, including the accent
+roles (red by day, Klein blue by night); the hex values in the template are
+contrast-checked candidates, not canon — the dark Klein blue in particular
+is a lifted variant candidate (#002FA7 itself is only 1.62:1 on obsidian,
+far under AA) that must pass screenshot review before freezing. The user's
+written design log (Notion, Humanistic Glass v0.1 — the P1 body, originally
+scoped to LT) plus the 2026-12-18 `personal_aesthetic` grill govern. When
+record and template disagree, the record wins and the template gets updated;
+never the reverse. Mark any value copied from a proposal rather than a
+decision as candidate in the file, exactly as the template does.
 
 ## Format rules that matter in practice
 
@@ -119,7 +129,11 @@ file, exactly as the template does.
 
 - A casual aesthetic remark never overwrites this file. Settled changes go
   through the user's design log first, then land here with the reason.
-- One accent per screen is a token discipline too: if a project enables
-  gold or violet, it replaces burgundy in `primary`; it does not join it.
+- One accent per mode is a token discipline too: Light `primary` is wine
+  red, Dark `primary` is Klein blue (lifted candidate), and the other
+  colour does not join in the same mode. Ornament gold/silver are baroque
+  edge decoration tokens, never a second accent. Dusk violet and ink green
+  are superseded/eliminated — do not re-enable them from old candidates;
+  changing accent roles means re-grilling in `personal_aesthetic` first.
 - Keep the file honest about status: candidate values labelled candidate,
   omitted sections listed with reasons, proposals not dressed as decisions.
